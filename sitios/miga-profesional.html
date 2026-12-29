@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miga, panadería en Villa del Parque</title>
+<meta name="description" content="Panadería de barrio en Villa del Parque, Buenos Aires. Pan de masa madre, facturas, tortas por encargo y mesas para reuniones. Pedidos por WhatsApp.">
+<meta name="claude:search" content="Sitio de ejemplo de una panadería de barrio, versión Profesional, creado por Capas para mostrar qué incluye ese plan.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gloock&display=swap">
+<style>
+:root{color-scheme:light;--manteca:#f6c945;--tinta:#2b1608;--blanco:#fff;--borde:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--manteca);color:var(--tinta);font:400 17px/1.55 Figtree,system-ui,sans-serif}
+::selection{background:var(--tinta);color:var(--manteca)}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1;text-wrap:balance}
+h2{font-size:clamp(2.8rem,7vw,6rem);letter-spacing:-.02em}
+img{display:block;max-width:100%;height:auto}
+
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px var(--borde)}
+header p{font-weight:600}
+header a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+.portada{position:relative;overflow-x:clip;padding:0 var(--borde) clamp(40px,6vw,80px)}
+h1{font-size:40vw;line-height:.82;letter-spacing:-.035em;margin-left:-.03em;padding-top:.02em}
+.pan{position:absolute;right:-10vw;top:19vw;width:66vw;pointer-events:none;animation:sube 1.3s cubic-bezier(.16,1,.3,1) both}
+@keyframes sube{from{transform:translate(5%,9%) rotate(5deg)}to{transform:none}}
+.ahora{position:relative;width:min(34vw,460px);margin-top:clamp(40px,6vw,88px);min-height:24vw}
+.estado{font:400 clamp(2rem,3.6vw,3.25rem)/1.05 Gloock,Georgia,serif;text-wrap:balance}
+.ahora p+p{margin-top:12px;max-width:34ch}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--tinta);color:var(--blanco);font:700 1.05rem Figtree,sans-serif;text-decoration:none;margin-top:24px;border:0;cursor:pointer;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.boton:hover{transform:translateY(-2px)}
+.sin-pan .pan{display:none}
+.sin-pan .ahora{min-height:0;width:min(100%,560px)}
+
+.donde ::selection{background:var(--manteca);color:var(--tinta)}
+
+.hacemos{background:var(--blanco);padding:clamp(56px,8vw,112px) var(--borde)}
+.columnas{display:grid;grid-template-columns:1fr 1fr;gap:56px clamp(40px,8vw,128px);margin-top:48px}
+.columnas h3{font-size:2rem;padding-bottom:12px;border-bottom:3px solid var(--tinta)}
+.precios{list-style:none}
+.precios li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid #e4d9d0}
+.precios b{font:400 1.55rem/1.1 Gloock,serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.precios small{display:block;font-size:15px;color:#6b5041}
+
+
+.donde{background:var(--tinta);color:var(--blanco);padding:clamp(56px,8vw,112px) var(--borde) 32px}
+.donde .dos{display:grid;grid-template-columns:6fr 5fr;gap:48px clamp(40px,7vw,112px)}
+.direccion{font:400 clamp(1.7rem,3vw,2.5rem)/1.15 Gloock,serif;margin-top:24px}
+.donde .dos p+p{margin-top:16px}
+.horarios{list-style:none;align-self:end}
+.donde .boton{background:var(--manteca);color:var(--tinta);margin-top:28px}
+.horarios li{display:flex;justify-content:space-between;gap:16px;padding:10px 16px;border-bottom:1px solid #6d5243;font-variant-numeric:tabular-nums}
+footer{margin-top:64px;font-size:14px;color:#e8d9cc}
+
+@media (max-width:860px){
+  h1{font-size:38.5vw}
+  .pan{position:relative;right:auto;top:auto;width:122vw;max-width:none;margin:-8vw 0 0 calc(3vw - var(--borde))}
+  .ahora{width:auto;margin-top:8px;min-height:0;max-width:520px}
+  .columnas,.donde .dos{grid-template-columns:1fr}
+}
+.nosotros{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(32px,6vw,96px);align-items:center;background:var(--manteca);padding:clamp(56px,8vw,112px) var(--borde)}
+.nosotros img{display:block;width:100%;height:auto}
+.nosotros figcaption{font-size:15px;margin-top:12px}
+.nosotros img{background:var(--blanco);border-radius:24px}
+.nosotros h2+p{margin-top:24px;font-size:1.3rem;line-height:1.45;max-width:34ch}
+.nosotros p+p{margin-top:16px;max-width:44ch}
+@media (max-width:860px){.nosotros{grid-template-columns:minmax(0,1fr)}}
+.hueco{display:grid;place-items:center;text-align:center;padding:16px;background:repeating-linear-gradient(135deg,#ecdcc9 0 14px,#f3e7d8 14px 28px);color:var(--tinta);font-weight:700;font-size:16px;line-height:1.35}
+.foto{position:relative;overflow:hidden;border-radius:24px;aspect-ratio:4/3;background:#ecdcc9}
+.foto img,.foto .hueco{width:100%;height:100%;object-fit:cover;border-radius:0}
+.foto small{position:absolute;left:10px;bottom:10px;background:var(--tinta);color:var(--blanco);font-size:14px;line-height:1;padding:7px 10px;border-radius:99px}
+header{position:sticky;top:0;z-index:20;background:var(--manteca)}
+html{scroll-padding-top:67px}
+header>a:last-child{margin-left:clamp(10px,2vw,28px)}
+header .logo{font:400 2rem/1 Gloock,serif;text-decoration:none}
+nav{display:flex;gap:4px clamp(14px,2.4vw,34px);margin-left:auto}
+header nav a{text-decoration:none;font-weight:600}
+header nav a:hover{text-decoration:underline}
+@media (max-width:860px){
+  header{flex-wrap:wrap;gap:0 16px;padding-block:6px}
+  header>a:last-child{margin-left:auto}
+  nav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;gap:20px}
+  header nav a{white-space:nowrap}
+  html{scroll-padding-top:98px}
+}
+@media (min-width:861px){
+  h1{font-size:27vw}
+  .pan{top:16vw;right:-7vw;width:62vw}
+  .ahora{width:min(32vw,460px);margin-top:clamp(48px,6.5vw,100px);min-height:32vw}
+}
+.explica{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(40px,8vw,128px);margin-top:48px}
+.explica h3{font-size:clamp(1.7rem,2.6vw,2.3rem)}
+.explica p{margin-top:12px;max-width:48ch}
+@media (max-width:760px){.explica{grid-template-columns:minmax(0,1fr)}}
+.calcular{background:var(--tinta);color:var(--blanco);padding:clamp(56px,8vw,112px) var(--borde);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,7vw,112px);align-items:start}
+.calcular ::selection{background:var(--manteca);color:var(--tinta)}
+.calcular h2{color:var(--manteca);font-size:clamp(2.6rem,5.6vw,5rem)}
+.calcular h2+p{margin-top:18px;font-size:1.15rem;max-width:38ch}
+.calcular label,.calcular legend{display:block;font-weight:700;margin-bottom:10px}
+fieldset{border:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;margin:0;font-weight:700}
+.seg input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 18px;border:2px solid currentColor;border-radius:99px}
+.seg input:checked+span{background:var(--manteca);border-color:var(--manteca);color:var(--tinta)}
+.seg input:focus-visible+span{outline:3px solid currentColor;outline-offset:3px}
+.gente{display:flex;align-items:baseline;gap:12px;margin:26px 0 0}
+.gente output{font:400 4.5rem/1 Gloock,serif;font-variant-numeric:tabular-nums;min-width:1.9ch}
+input[type=range]{width:100%;height:44px;accent-color:var(--manteca);cursor:pointer}
+.cuenta{background:var(--manteca);color:var(--tinta);border-radius:28px;padding:clamp(22px,3vw,40px)}
+.cuenta ul{list-style:none}
+.cuenta li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgb(43 22 8/.3);font-weight:600;font-variant-numeric:tabular-nums}
+.cuenta .total{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font:400 clamp(2rem,3.6vw,3rem)/1.1 Gloock,serif;margin-top:18px;font-variant-numeric:tabular-nums}
+.cuenta .guia{margin-top:12px;font-size:15px}
+@media (max-width:860px){.calcular{grid-template-columns:minmax(0,1fr)}}
+.tira{background:var(--manteca);padding:0 var(--borde) clamp(56px,8vw,112px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,28px)}
+/* barra de horario: el frente pasa de día a noche y avisa si está abierto */
+.fachada{display:grid;overflow:hidden}
+.fachada img{grid-area:1/1}
+.fachada .noche{opacity:0}
+.hs{--punto:var(--punto-hs);margin-top:18px}
+.hs-fila{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hs output{font-size:2rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.hs select{min-height:48px;padding:0 12px;border:2px solid currentColor;border-radius:12px;background:#fff;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.hs input{display:block;color:inherit;width:100%;height:48px;margin:0;padding:0;border:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.hs input::-webkit-slider-runnable-track{height:6px;border-radius:9px;background:linear-gradient(90deg,currentColor var(--p,0%),color-mix(in srgb,currentColor 28%,transparent) var(--p,0%))}
+.hs input::-moz-range-track{height:6px;border-radius:9px;background:color-mix(in srgb,currentColor 28%,transparent)}
+.hs input::-moz-range-progress{height:6px;border-radius:9px;background:currentColor}
+.hs input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;background:var(--punto);border:3px solid currentColor}
+.hs input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--punto);border:3px solid currentColor}
+.hs .hs-estado{margin:0;max-width:none;font-size:17px;font-weight:700;color:inherit;min-height:3.1em}
+.hs button{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
+.hs button[hidden]{display:block!important;visibility:hidden}
+.fachada{border-radius:24px}
+.hs{--punto-hs:#fff}
+.consulta{background:var(--blanco);padding:clamp(56px,8vw,112px) var(--borde);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,7vw,112px);align-items:start}
+.consulta h2{font-size:clamp(2.6rem,5.6vw,5rem)}
+.consulta h2+p{margin-top:18px;font-size:1.15rem;max-width:38ch}
+.chat{display:grid;gap:12px;justify-items:start;min-height:300px;align-content:start}
+.globo{background:#f3e7d8;border-radius:22px 22px 22px 6px;padding:13px 20px;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.borrador{white-space:pre-line;background:var(--manteca)}
+.resp{justify-self:end;background:var(--tinta);color:var(--blanco);border-radius:22px 22px 6px 22px;padding:12px 20px;font-weight:700}
+.opciones{display:flex;flex-wrap:wrap;gap:10px}
+.aviso{font-weight:700}
+.opciones a{display:inline-flex;align-items:center;text-decoration:none}
+.opciones button,.opciones a{min-height:48px;padding:6px 20px;border-radius:99px;border:2px solid var(--tinta);background:none;color:inherit;font:700 1rem Figtree,sans-serif;cursor:pointer}
+.opciones button:hover,.opciones a:hover{background:var(--tinta);color:var(--blanco)}
+.opciones input{min-height:48px;padding:8px 16px;border:2px solid var(--tinta);border-radius:14px;background:#fff;color:inherit;font:600 17px Figtree,sans-serif;width:100%}
+.opciones [aria-pressed=true]{background:var(--manteca);color:var(--tinta)}
+.opciones input{flex:1 1 200px;width:auto}
+.reiniciar{min-height:44px;border:0;background:none;color:inherit;font:700 1rem Figtree,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.dudas{background:var(--blanco);padding:0 var(--borde) clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px clamp(40px,7vw,112px)}
+.dudas h2{font-size:clamp(2.6rem,5.6vw,5rem)}
+details{border-top:2px solid var(--tinta)}
+details:last-child{border-bottom:2px solid var(--tinta)}
+summary{min-height:64px;padding:16px 0;font-weight:700;font-size:1.2rem;cursor:pointer}
+details p{padding:0 0 20px;max-width:56ch}
+@media (max-width:860px){.consulta,.dudas{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<script>
+/* avisa a la galería que la página cargó */if(parent!==self)parent.postMessage('capas-lista','*');
+/* si todavía no está la foto, queda el lugar marcado */
+function falta(i){var d=document.createElement('div');d.className='hueco';d.textContent='Acá va una foto: '+i.alt.toLowerCase();var s=i.parentNode.querySelector('small');if(s)s.remove();i.replaceWith(d)}
+</script>
+</head>
+<body>
+<header>
+  <a class="logo" href="#inicio">Miga</a>
+  <nav aria-label="Partes de la página">
+    <a href="#hacemos">Qué hacemos</a>
+    <a href="#calcular">Cuánto pedir</a><a href="#nosotros">Nosotros</a><a href="#dudas">Preguntas</a><a href="#donde">Dónde</a>
+  </nav>
+  <a href="#consulta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Encargar</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <h1>Miga</h1>
+  <img class="pan" src="../img/miga-escena.webp" width="1400" height="1100" alt="Tabla con pan de campo, baguettes, medialunas, un palo de amasar y el cartel de Miga" onerror="document.body.classList.add('sin-pan')">
+  <div class="ahora">
+    <p class="estado">Pan recién horneado, de martes a domingo</p>
+    <p>Amasamos en el local y horneamos cuatro veces por día.</p>
+    <a class="boton" href="#consulta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Hacer un encargo</a>
+  </div>
+</section>
+
+
+<section class="hacemos" id="hacemos" aria-labelledby="t-hacemos">
+  <h2 id="t-hacemos">Lo que hacemos</h2>
+  <div class="columnas">
+    <div>
+      <h3>Panes</h3>
+      <ul class="precios">
+        <li><span>Pan francés<small>El kilo</small></span><b>$3.200</b></li>
+        <li><span>Pan de campo<small>Pieza de 800 g, masa madre</small></span><b>$4.500</b></li>
+        <li><span>Baguette<small>Unidad</small></span><b>$1.800</b></li>
+        <li><span>Pan de salvado y semillas<small>Pieza de 500 g</small></span><b>$3.600</b></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Facturas y dulces</h3>
+      <ul class="precios">
+        <li><span>Medialunas de manteca<small>La docena</small></span><b>$9.600</b></li>
+        <li><span>Facturas surtidas<small>La docena</small></span><b>$9.000</b></li>
+        <li><span>Pasta frola<small>Membrillo o batata, entera</small></span><b>$11.000</b></li>
+        <li><span>Sándwiches de miga<small>La docena, jamón y queso</small></span><b>$12.500</b></li>
+      </ul>
+    </div>
+  </div>
+  <div class="explica">
+    <div><h3>Pan de masa madre</h3><p>Fermenta toda la noche y sale con corteza gruesa y miga húmeda. Guardado en una bolsa de tela, aguanta tres o cuatro días.</p></div>
+    <div><h3>Facturas de manteca</h3><p>Las hacemos con manteca, sin margarina. Podés pedir la docena surtida o elegir solo las que te gustan.</p></div>
+    <div><h3>Tortas por encargo</h3><p>Elegís el tamaño, el bizcochuelo y el relleno. Pedila con dos días de anticipación y, si es para el fin de semana, con tres.</p></div>
+    <div><h3>Mesas para reuniones</h3><p>Sándwiches de miga, facturas y algo dulce, en bandejas listas para servir. Te ayudamos a calcular la cantidad.</p></div>
+  </div>
+</section>
+
+
+<section class="calcular" id="calcular" aria-labelledby="t-cal">
+  <div>
+    <h2 id="t-cal">¿Cuánto pido para mi reunión?</h2>
+    <p>Decinos cuántos son y qué van a comer. Te mostramos una cantidad aproximada y lo que sale.</p>
+    <fieldset class="seg" id="tipo" style="margin-top:28px"><legend>¿Qué estás organizando?</legend>
+      <label><input type="radio" name="tipo" value="desayuno" checked><span>Desayuno</span></label>
+      <label><input type="radio" name="tipo" value="merienda"><span>Merienda</span></label>
+      <label><input type="radio" name="tipo" value="cumple"><span>Cumpleaños</span></label>
+    </fieldset>
+    <p class="gente"><output id="n-gente" for="gente">12</output><label for="gente" style="margin:0">personas</label></p>
+    <input type="range" id="gente" min="4" max="60" step="2" value="12">
+  </div>
+  <div class="cuenta" aria-live="polite">
+    <ul id="lista-cuenta"></ul>
+    <p class="total"><span>Total</span><span id="total-cuenta"></span></p>
+    <p class="guia">Es una guía, con precios de ejemplo. Lo ajustamos con vos.</p>
+    <button type="button" class="boton" id="mandar-cuenta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Encargar esta cantidad</button>
+  </div>
+</section>
+
+</main>
+
+<section class="nosotros" id="nosotros" aria-labelledby="t-nos">
+  <figure><div class="fachada"><img src="../img/local-miga.webp" width="900" height="900" loading="lazy" alt="El frente de Miga en 3D: toldo a rayas marrón y blanco y la vidriera llena de panes"><img class="noche" id="hs-noche" src="../img/local-miga-noche.webp" width="900" height="900" loading="lazy" alt="" onerror="this.remove()"></div>
+    <div class="hs">
+      <div class="hs-fila"><output id="hs-reloj" for="hs-rango hs-dia">12:00</output><select id="hs-dia" aria-label="Día de la semana"></select></div>
+      <input id="hs-rango" type="range" min="0" max="1439" step="1" value="720" aria-label="Hora del día">
+      <p class="hs-estado" id="hs-estado" aria-live="polite"></p>
+      <button type="button" id="hs-ahora" hidden>Volver a la hora actual</button>
+    </div>
+  </figure>
+  <div>
+    <h2 id="t-nos">Quiénes somos</h2>
+    <p>Somos una panadería de barrio. Amasamos a la madrugada y horneamos cuatro veces por día.</p>
+    <p>Trabajamos con masa madre y manteca. Cuando se termina una horneada, esperamos la siguiente.</p>
+    <div style="margin-top:28px"><div class="foto"><img src="../img/fotos/miga-local.webp" width="1200" height="900" loading="lazy" alt="La vidriera de la panadería" onerror="falta(this)"><small>Foto de ejemplo</small></div></div>
+  </div>
+</section>
+
+<div class="tira">
+  <div class="foto"><img src="../img/fotos/miga-amasado.webp" width="1200" height="900" loading="lazy" alt="Las manos amasando" onerror="falta(this)"><small>Foto de ejemplo</small></div>
+  <div class="foto"><img src="../img/fotos/miga-medialunas-bandeja.webp" width="1200" height="900" loading="lazy" alt="Medialunas recién horneadas" onerror="falta(this)"><small>Foto de ejemplo</small></div>
+</div>
+
+<section class="consulta" id="consulta" aria-labelledby="t-con">
+  <div><h2 id="t-con">¿Qué necesitás?</h2><p>Respondé estas preguntas y te queda el mensaje escrito, listo para mandar por WhatsApp.</p></div>
+  <div class="chat" id="chat" aria-live="polite"></div>
+</section>
+
+<section class="dudas" id="dudas" aria-labelledby="t-dud">
+  <h2 id="t-dud">Preguntas frecuentes</h2>
+  <div>
+    <details><summary>¿Con cuánta anticipación encargo?</summary><p>Pan y facturas, de un día para el otro. Tortas y mesas para reuniones, con dos o tres días.</p></details>
+    <details><summary>¿Hacen envíos?</summary><p>Sí, en Villa del Parque y barrios cercanos. El costo depende de la distancia y te lo confirmamos por WhatsApp.</p></details>
+    <details><summary>¿Tienen opciones sin gluten?</summary><p>No. Trabajamos con harina de trigo todo el día y no podemos evitar el contacto.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>En efectivo o por transferencia, al retirar. Para tortas pedimos una seña.</p></details>
+  </div>
+</section>
+
+<section class="donde" id="donde" aria-labelledby="t-donde">
+  <div class="dos">
+    <div>
+      <h2 id="t-donde">Pasá a buscarlo</h2>
+      <p class="direccion">Los Aromos 1240,<br>Villa del Parque, Buenos Aires</p>
+      <p>A media cuadra de la plaza. Si venís temprano, las medialunas salen a las 7.</p>
+      <a class="boton" href="#consulta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Hacer un encargo</a>
+    </div>
+    <ul class="horarios" aria-label="Horarios">
+      <li><span>Martes a sábado</span><span>7 a 20</span></li>
+      <li><span>Domingo</span><span>8 a 13</span></li>
+      <li><span>Lunes</span><span>Cerrado</span></li>
+    </ul>
+  </div>
+  <footer>Negocio de ejemplo. Los mensajes de WhatsApp le llegan a Capas. Los precios son de ejemplo.</footer>
+</section>
+<!-- pie de Capas: va en todas las paginas que hace el estudio -->
+<style>
+.firma-capas{--b:clamp(20px,5vw,72px);clear:both;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px clamp(24px,4vw,56px);align-items:center;padding:36px var(--b) 32px;background:#143a2e;color:#fff;font:400 16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;text-align:left}
+.firma-capas *{margin:0;max-width:none;letter-spacing:normal}
+.firma-capas .fc-marca{display:flex;align-items:center;gap:10px;font-size:24px;line-height:1;font-weight:800}
+.firma-capas .fc-marca svg{width:36px;height:36px;flex:none}
+.firma-capas .fc-lema{font-size:16px;color:#fff;text-wrap:pretty}
+.firma-capas a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;background:#ffcf33;color:#14231c;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.firma-capas a:hover{background:#ffdc66}
+.firma-capas a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.firma-capas .fc-legal{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.28);font-size:14px;color:#dfe9e3;text-wrap:pretty}
+@media(max-width:760px){.firma-capas{grid-template-columns:minmax(0,1fr);justify-items:start}.firma-capas .fc-legal{width:100%}}
+</style>
+<div class="firma-capas" role="contentinfo" aria-label="Página hecha por Capas">
+  <p class="fc-marca"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3l14 7-14 7-14-7z" fill="#ffcf33"/><path d="M3 17l14 7 14-7M3 24l14 7 14-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Capas</p>
+  <p class="fc-lema">Esta página la hizo Capas. Creamos páginas web para negocios y pymes, con escenas 3D propias y pedidos por WhatsApp.</p>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20de%20Miga%20y%20quiero%20una%20para%20mi%20negocio."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quiero mi página</a>
+  <p class="fc-legal">© <span id="fc-anio">2026</span> Capas. Todos los derechos reservados. El diseño, las escenas 3D y el código de esta página son obra de Capas. No se pueden copiar, modificar ni usar en otro sitio sin su autorización por escrito.</p>
+</div>
+<script>document.getElementById('fc-anio').textContent=Math.max(2026,new Date().getFullYear())</script>
+
+<script>
+var WA='https://wa.me/5493517898772?text='+encodeURIComponent('Estoy probando el ejemplo de Capas (Miga, Profesional).\n\n');
+var pesos=function(n){return '$'+n.toLocaleString('es-AR')};
+var HORARIO=[[[8,13]],[],[[7,20]],[[7,20]],[[7,20]],[[7,20]],[[7,20]]];
+/* barra de horario. Abre en la hora real de Argentina. HORARIO: de domingo a sábado, en horas */
+(function(){
+  var HORARIO=window.HORARIO;
+  var DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  var $=function(id){return document.getElementById(id)},rango=$('hs-rango'),sel=$('hs-dia'),vivo=true,hoy=-1;
+  var FMT=new Intl.DateTimeFormat('en-US',{timeZone:'America/Argentina/Buenos_Aires',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  function ahora(){
+    var p={};FMT.formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    return {dia:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),min:+p.hour*60+ +p.minute};
+  }
+  function hora(h){h=Math.round(h*60);return Math.floor(h/60)+':'+('0'+h%60).slice(-2)}
+  function lista(){
+    var v=sel.value;sel.innerHTML='';
+    [1,2,3,4,5,6,0].forEach(function(d){sel.add(new Option((d===hoy?'Hoy, ':'')+(d===hoy?DIAS[d]:DIAS[d][0].toUpperCase()+DIAS[d].slice(1)),d))});
+    if(v!=='')sel.value=v;
+  }
+  function estado(d,h){
+    var i,t,k;
+    for(i=0;i<HORARIO[d].length;i++){t=HORARIO[d][i];if(h>=t[0]&&h<t[1])return 'Abierto. Cierra a '+(t[1]===24?'la medianoche':'las '+hora(t[1]))+'.'}
+    var cola=' Escribinos igual por WhatsApp.';
+    for(i=0;i<HORARIO[d].length;i++)if(h<HORARIO[d][i][0])return 'Cerrado. Abre a las '+hora(HORARIO[d][i][0])+'.'+cola;
+    for(k=1;k<8;k++){t=HORARIO[(d+k)%7];if(t.length)return 'Cerrado. Abre el '+DIAS[(d+k)%7]+' a las '+hora(t[0][0])+'.'+cola}
+  }
+  function pintar(){
+    var m=+rango.value,h=m/60,txt=hora(h),e=estado(+sel.value,h),n=$('hs-noche');
+    var t=Math.min(1,Math.max(0,h<12?(8-h)/3:(h-17)/4));t=t*t*(3-2*t);
+    $('hs-reloj').textContent=txt;
+    rango.style.setProperty('--p',m/1439*100+'%');
+    rango.setAttribute('aria-valuetext',DIAS[sel.value]+', '+txt);
+    if(n)n.style.opacity=t;
+    if($('hs-estado').textContent!==e)$('hs-estado').textContent=e;
+    $('hs-ahora').hidden=vivo;
+  }
+  function real(){
+    var a=ahora();
+    if(a.dia!==hoy){hoy=a.dia;lista()}
+    if(vivo){sel.value=a.dia;rango.value=a.min;pintar()}
+  }
+  function mover(){vivo=false;pintar()}
+  rango.addEventListener('input',mover);
+  sel.addEventListener('change',mover);
+  rango.addEventListener('keydown',function(e){
+    var d={ArrowRight:15,ArrowUp:15,ArrowLeft:-15,ArrowDown:-15}[e.key];
+    if(d){e.preventDefault();rango.value=+rango.value+d;mover()}
+  });
+  $('hs-ahora').addEventListener('click',function(){rango.focus({preventScroll:true});vivo=true;real()});
+  real();setInterval(real,10000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)real()});
+})();
+/* asistente de WhatsApp: hace las preguntas y deja el mensaje escrito.
+   cfg: {pasos, final, mensaje(respuestas), antes(), reiniciar}
+   pasos: lista, o función(respuestas) que la devuelve. Cada paso: [clave, pregunta, [opciones], {tipo, valida(v), ver(v), saltar, ejemplo, varias}]
+   varias: se pueden marcar varias opciones; la respuesta es una lista
+   antes(respuestas): si devuelve texto, se muestra eso en lugar de las preguntas (por ejemplo, pedido vacío)
+   devuelve {pintar(), poner({clave:valor}), leer(clave)} */
+function asistente(id, cfg){
+  var caja=document.getElementById(id), r={}, marcas=[], error='';
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
+  function pintar(foco){
+    var previo=caja.querySelector('form input'), quien=previo&&previo.form.dataset.k, valor=previo&&previo.value;
+    var antes=cfg.antes&&cfg.antes(r); if(antes){caja.innerHTML=antes;return}
+    var pasos=typeof cfg.pasos==='function'?cfg.pasos(r):cfg.pasos, h='', i, hubo=Object.keys(r).length>0;
+    for(i=0;i<pasos.length;i++){
+      var p=pasos[i], k=p[0], x=p[3]||{}; h+='<p class="globo">'+p[1]+'</p>';
+      if(r[k]&&x.valida&&x.valida(r[k])){error=x.valida(r[k]);delete r[k]}
+      if(!r[k]){
+        h+= x.varias ? '<div class="opciones varias" role="group" aria-label="'+esc(p[1])+'">'+p[2].map(function(o){return '<button type="button" data-marca="'+esc(o)+'" aria-pressed="'+(marcas.indexOf(o)>-1)+'">'+esc(o)+'</button>'}).join('')+'</div><button type="button" class="boton" data-listo="'+k+'" style="margin-top:0">Seguir</button>'
+          : p[2] ? '<div class="opciones">'+p[2].map(function(o){return '<button type="button" data-k="'+k+'" data-v="'+esc(o)+'">'+esc(o)+'</button>'}).join('')+'</div>'
+          : '<form class="opciones" novalidate data-k="'+k+'"><input type="'+(x.tipo||'text')+'" maxlength="'+(x.tipo?20:160)+'" placeholder="'+esc(x.ejemplo||'')+'" aria-label="'+esc(p[1])+'"><button>Seguir</button>'+(x.saltar?'<button type="button" data-k="'+k+'" data-v="'+esc(x.saltar)+'">'+esc(x.saltar)+'</button>':'')+'</form>';
+        if(error)h+='<p class="aviso" role="alert">'+esc(error)+'</p>';
+        break;
+      }
+      hubo=true; h+='<p class="resp">'+esc(x.ver?x.ver(r[k]):x.varias?r[k].join(', '):r[k])+'</p>';
+    }
+    if(i===pasos.length) h+='<p class="globo">'+cfg.final+'</p><p class="globo borrador">'+esc(cfg.mensaje(r))+'</p><a class="boton" target="_blank" rel="noopener" href="'+WA+encodeURIComponent(cfg.mensaje(r))+'"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Mandar por WhatsApp</a>';
+    if(hubo) h+='<button type="button" class="reiniciar">'+(cfg.reiniciar||'Empezar de nuevo')+'</button>';
+    caja.innerHTML=h; error='';
+    var nuevo=caja.querySelector('form input'); if(nuevo&&valor&&nuevo.form.dataset.k===quien)nuevo.value=valor;
+    if(foco){ var s=caja.querySelector('.opciones button, .opciones input, a.boton'); if(s)s.focus({preventScroll:true}); }
+  }
+  caja.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b||b.type==='submit')return;
+    if(b.dataset.marca){ var m=marcas.indexOf(b.dataset.marca); if(m<0)marcas.push(b.dataset.marca); else marcas.splice(m,1); b.setAttribute('aria-pressed',m<0); var av=caja.querySelector('.aviso'); if(av)av.remove(); return }
+    if(b.dataset.listo){ if(marcas.length){r[b.dataset.listo]=marcas;marcas=[]} else error='Elegí al menos una opción.' }
+    else if(b.classList.contains('reiniciar')){r={};marcas=[]} else r[b.dataset.k]=b.dataset.v;
+    pintar(true);
+  });
+  caja.addEventListener('submit',function(e){ e.preventDefault();
+    var k=e.target.dataset.k, v=e.target.querySelector('input').value.trim();
+    if(v)r[k]=v; else error='Completá este dato para seguir.';
+    pintar(true) });
+  pintar();
+  return {pintar:function(){pintar()}, poner:function(d){for(var k in d)r[k]=d[k];pintar()}, leer:function(k){return r[k]}};
+}
+/* los productos salen de la lista de precios, así siempre son los mismos */
+var PRODUCTOS=[].map.call(document.querySelectorAll('.precios li>span'),function(s){return s.firstChild.textContent});
+var especial=function(q){return /^Una (torta|mesa)/.test(q)};
+var charla=asistente('chat',{
+  pasos:function(r){
+    var q=r.que||[], p=[['que','¡Hola! ¿Qué querés encargar? Podés elegir varias cosas.',PRODUCTOS.concat('Una torta','Una mesa para una reunión','Otra cosa'),{varias:true}]];
+    if(q.indexOf('Otra cosa')>-1)p.push(['otra','Contanos qué necesitás.',null,{ejemplo:'Ej.: pan sin sal'}]);
+    if(q.some(function(x){return PRODUCTOS.indexOf(x)>-1}))p.push(['cantidad','¿Qué cantidad de cada cosa?',null,{ejemplo:'Ej.: 1 kilo, 2 docenas',saltar:'Lo vemos por mensaje'}]);
+    if(q.some(especial))p.push(['cuanto','¿Para cuántas personas?',['Hasta 6','De 7 a 15','De 16 a 30','Más de 30']]);
+    if(r.detalle&&q.length===1)p.push(['algo','¿Querés sumar algo más?',null,{saltar:'No, nada más'}]);
+    p.push(['cuando','¿Para cuándo lo necesitás?',['Mañana','Esta semana','El fin de semana','Más adelante']],['nombre','¿Cómo te llamás?']);
+    return p;
+  },
+  final:'Listo. Este es tu mensaje:',
+  mensaje:function(r){
+    var con=function(k){return r.que.some(k)}, prod=function(x){return PRODUCTOS.indexOf(x)>-1};
+    return 'Hola Miga, soy '+r.nombre+'. Quiero encargar:'+r.que.map(function(x){
+        return '\n- '+(x==='Otra cosa'?x+': '+r.otra:x)+(/^Una mesa/.test(x)&&r.detalle?r.detalle:'')}).join('')
+      +(con(prod)&&r.cantidad!=='Lo vemos por mensaje'?'\nCantidad: '+r.cantidad:'')
+      +(con(especial)?'\nPara: '+r.cuanto.toLowerCase()+' personas':'')
+      +(r.detalle&&r.que.length===1&&r.algo!=='No, nada más'?'\nSumar también: '+r.algo:'')
+      +'\nCuándo: '+r.cuando.toLowerCase();
+  }
+});
+/* lo calculado pasa al asistente: sale en el mismo mensaje, junto con lo que ya se haya elegido */
+function encargar(c){
+  var ya=(charla.leer('que')||[]).filter(function(x){return !/^Una mesa/.test(x)});
+  charla.poner({que:ya.concat('Una mesa para '+c.reunion),cuanto:String(c.gente),detalle:':\n'+c.items.map(function(x){return '   '+x.n+': '+x.c+' '+x.u}).join('\n')+'\n   Total aproximado: '+pesos(c.total)});
+  document.getElementById('consulta').scrollIntoView();
+}
+
+/* cuánto pedir: por persona, según la reunión. [nombre, unidades por persona, unidades por bulto, bulto, precio, clave del catálogo] */
+(function(){
+  var F=['Facturas surtidas',12,'docena',9000,'facturas'],M=['Medialunas de manteca',12,'docena',9600,'medialunas'],S=['Sándwiches de miga',12,'docena',12500,'sandwiches'],P=['Pasta frola',10,'entera',11000,'pastafrola'],T=['Torta',12,'de 12 porciones',38000,'torta-chica-vainilla-dulce-merengue-nada'];
+  var MENU={desayuno:[[M,1.5],[F,1]],merienda:[[F,1.5],[S,2],[P,.5]],cumple:[[S,4],[F,1],[T,1]]};
+  var $=function(i){return document.getElementById(i)}, cuenta;
+  function pintar(){
+    var n=+$('gente').value,t=document.querySelector('[name=tipo]:checked').value,total=0,items=[];
+    $('n-gente').textContent=n;
+    $('lista-cuenta').innerHTML=MENU[t].map(function(x){
+      var p=x[0],c=Math.ceil(n*x[1]/p[1]),s=c*p[3];total+=s;
+      var u=p[2]==='docena'?(c>1?'docenas':'docena'):p[2]==='entera'?(c>1?'enteras':'entera'):p[2];
+      items.push({k:p[4],n:p[0],c:c,u:u,p:p[3]});
+      return '<li><span>'+p[0]+'<br>'+c+' '+u+'</span><span>'+pesos(s)+'</span></li>';
+    }).join('');
+    $('total-cuenta').textContent=pesos(total);
+    cuenta={gente:n,reunion:{desayuno:'un desayuno',merienda:'una merienda',cumple:'un cumpleaños'}[t],items:items,total:total};
+    if(window.cambioCuenta)cambioCuenta();
+  }
+  $('gente').addEventListener('input',pintar);$('tipo').addEventListener('change',pintar);
+  $('mandar-cuenta').addEventListener('click',function(){encargar(cuenta)});pintar();
+})();
+</script>
+</body>
+</html>

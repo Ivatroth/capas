@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mantel, catering para eventos en Buenos Aires</title>
+<meta name="description" content="Catering para cumpleaños, casamientos y reuniones de trabajo en Buenos Aires. Bocados, mesas dulces y bebidas, con la mesa armada. Presupuestos por WhatsApp.">
+<meta name="claude:search" content="Sitio de ejemplo de un catering para eventos, versión Profesional, creado por Capas para mostrar qué incluye ese plan.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700;800&family=Caprasimo&display=swap">
+<style>
+:root{color-scheme:light;--vino:#7a1238;--rosa:#ffd9e0;--crema:#fff6f1;--yema:#ffc24a;--borde:clamp(18px,5vw,76px);
+  --tinta:#430a20;--papel:#fff6f1;--acento:#7a1238;--sobre:#fff;--suave:#ffd9e0;--linea:#e5b3bf;--gris:#76415a;--boton:#7a1238;--boton-t:#fff;--tf:Caprasimo,Georgia,serif;--tw:400;--r:26px;--fondo3d:#ffd9e0}
+/* piezas comunes. Cada página define: --tinta --papel --acento --sobre --suave --linea --gris --boton --boton-t --tf (letra de títulos) --tw --r --borde */
+*{box-sizing:border-box;margin:0;padding:0}
+body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+::selection{background:var(--acento);color:var(--sobre)}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:var(--tf);font-weight:var(--tw);line-height:1;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+button,input,select{font:inherit}
+.bloque{padding:clamp(56px,8vw,112px) var(--borde)}
+.boton{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:8px 28px;border-radius:999px;background:var(--boton);color:var(--boton-t);font-weight:700;font-size:1.05rem;line-height:1.2;text-decoration:none;border:2px solid transparent;cursor:pointer;margin-top:24px;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.boton:hover{transform:translateY(-2px)}
+.hueco{display:grid;place-items:center;text-align:center;padding:16px;background:repeating-linear-gradient(135deg,var(--suave) 0 14px,var(--papel) 14px 28px);color:var(--tinta);font-weight:700;font-size:16px;line-height:1.35}
+.foto{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/3;background:var(--suave)}
+.foto img,.foto .hueco{width:100%;height:100%;object-fit:cover}
+.foto small{position:absolute;left:10px;bottom:10px;background:var(--tinta);color:#fff;font-size:14px;line-height:1;padding:7px 10px;border-radius:99px}
+[hidden]{display:none!important}
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:4px 16px;padding:10px var(--borde)}
+.barra .logo{font-family:var(--tf);font-weight:var(--tw);font-size:2rem;line-height:1}
+.barra a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}
+.barra a:hover{text-decoration:underline}
+.barra nav{display:flex;gap:4px clamp(14px,2.2vw,32px);margin-left:auto}
+.barra>a:last-child{margin-left:clamp(10px,2vw,28px);white-space:nowrap}
+html{scroll-padding-top:66px}
+@media (max-width:900px){
+  .barra{flex-wrap:wrap;padding-block:6px}
+  .barra>a:last-child{margin-left:auto}
+  .barra nav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;gap:20px}
+  .barra nav a{white-space:nowrap}
+  html{scroll-padding-top:98px}
+}
+fieldset{border:0;min-width:0}
+legend,.rotulo{display:block;font-weight:700;margin-bottom:10px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;font-weight:700}
+.seg input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 18px;border:2px solid currentColor;border-radius:99px}
+.seg i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgb(0 0 0/.3);margin-left:-6px}
+.seg input:checked+span{background:var(--acento);border-color:var(--acento);color:var(--sobre)}
+.seg input:focus-visible+span{outline:3px solid currentColor;outline-offset:3px}
+.gente{display:flex;align-items:baseline;gap:12px;margin-top:26px;font-weight:700}
+.gente output{font-family:var(--tf);font-weight:var(--tw);font-size:4.5rem;line-height:1;font-variant-numeric:tabular-nums;min-width:1.9ch}
+input[type=range]:not(#hs-rango){width:100%;height:44px;accent-color:var(--acento);cursor:pointer}
+.campo{width:100%;min-height:52px;font-weight:600;font-size:17px;color:var(--tinta);background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:10px 14px}
+.cuenta ul{list-style:none}
+.cuenta li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--linea);font-weight:600;font-variant-numeric:tabular-nums}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-family:var(--tf);font-weight:var(--tw);font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.15;margin-top:18px;font-variant-numeric:tabular-nums}
+.guia{margin-top:12px;font-size:15px}
+.aviso{font-weight:700;min-height:1.6em;margin-top:10px}
+/* barra de horario: el frente pasa de día a noche y avisa si está abierto */
+.fachada{display:grid;overflow:hidden}
+.fachada img{grid-area:1/1}
+.fachada .noche{opacity:0}
+.hs{--punto:var(--punto-hs);margin-top:18px}
+.hs-fila{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hs output{font-size:2rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.hs select{min-height:48px;padding:0 12px;border:2px solid currentColor;border-radius:12px;background:#fff;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.hs input{display:block;color:inherit;width:100%;height:48px;margin:0;padding:0;border:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.hs input::-webkit-slider-runnable-track{height:6px;border-radius:9px;background:linear-gradient(90deg,currentColor var(--p,0%),color-mix(in srgb,currentColor 28%,transparent) var(--p,0%))}
+.hs input::-moz-range-track{height:6px;border-radius:9px;background:color-mix(in srgb,currentColor 28%,transparent)}
+.hs input::-moz-range-progress{height:6px;border-radius:9px;background:currentColor}
+.hs input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;background:var(--punto);border:3px solid currentColor}
+.hs input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--punto);border:3px solid currentColor}
+.hs .hs-estado{margin:0;max-width:none;font-size:17px;font-weight:700;color:inherit;min-height:3.1em}
+.hs button{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
+.hs button[hidden]{display:block!important;visibility:hidden}
+.fachada{border-radius:var(--r)}
+.chat{display:grid;gap:12px;justify-items:start;min-height:300px;align-content:start}
+.globo{background:var(--globo,var(--suave));color:var(--tinta);border-radius:22px 22px 22px 6px;padding:13px 20px;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.borrador{white-space:pre-line;background:var(--acento);color:var(--sobre)}
+.resp{justify-self:end;background:var(--resp,var(--tinta));color:var(--resp-t,#fff);border-radius:22px 22px 6px 22px;padding:12px 20px;font-weight:700;max-width:100%;overflow-wrap:anywhere}
+.opciones{display:flex;flex-wrap:wrap;gap:10px}
+.opciones button,.opciones a{display:inline-flex;align-items:center;min-height:48px;padding:6px 20px;border-radius:99px;border:2px solid currentColor;background:none;color:inherit;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;text-align:left}
+.opciones button:hover,.opciones a:hover{background:var(--resp,var(--tinta));color:var(--resp-t,#fff);border-color:var(--resp,var(--tinta))}
+.opciones [aria-pressed=true]{background:var(--acento);border-color:var(--acento);color:var(--sobre)}
+.opciones input{flex:1 1 200px;min-width:0;min-height:48px;padding:8px 16px;border:2px solid var(--tinta);border-radius:14px;background:#fff;color:var(--tinta);font-weight:600;font-size:17px}
+.reiniciar{min-height:44px;border:0;background:none;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+details{border-top:2px solid currentColor}
+details:last-child{border-bottom:2px solid currentColor}
+summary{min-height:64px;padding:18px 0;font-weight:700;font-size:1.2rem;line-height:1.35;cursor:pointer}
+details p{padding:0 0 20px;max-width:56ch}
+body{background:var(--rosa);color:var(--tinta);font:400 17px/1.55 'Albert Sans',system-ui,sans-serif}
+h2{font-size:clamp(2.7rem,6vw,5.4rem);letter-spacing:-.02em}
+h3{font-size:1.7rem;line-height:1.05}
+.barra{background:var(--rosa)}
+/* borde de mantel: ondas que caen sobre lo que sigue */
+.onda{position:relative}
+.onda::after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;z-index:2;pointer-events:none;background:radial-gradient(circle at 32px -7px,var(--cae) 32px,transparent 32.6px) repeat-x 0 0/64px 26px}
+.portada{overflow-x:clip;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:0 16px;padding:0 0 clamp(24px,3vw,44px) var(--borde)}
+h1{font-size:clamp(3.3rem,7.2vw,7.4rem);line-height:.92;letter-spacing:-.03em;color:var(--vino)}
+.portada img{width:104%;max-width:none;margin-left:-6%;animation:sirve 1s cubic-bezier(.16,1,.3,1) both}
+@media (max-width:860px){.portada{grid-template-columns:minmax(0,1fr);padding-right:var(--borde)}.portada img{width:114%;margin:0 0 0 -7%}}
+@keyframes sirve{from{transform:translateY(-6%) rotate(-3deg)}to{transform:none}}
+.portada p:not(.lema){font-size:1.2rem;max-width:34ch;margin-top:18px}
+.menus{background:var(--vino);color:#fff;--cae:#7a1238}
+.menus h2{color:var(--rosa)}
+.menus ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(32px,7vw,112px);margin-top:clamp(32px,4vw,56px)}
+.menus h3{font-size:clamp(1.8rem,3vw,2.7rem)}
+.menus li p{margin-top:8px;max-width:38ch}
+.menus li b{display:inline-block;margin-top:12px;font-size:1.35rem;font-weight:800;color:var(--yema);font-variant-numeric:tabular-nums}
+.menus>p{margin-top:40px;max-width:60ch}
+.menus ::selection{background:var(--rosa);color:var(--tinta)}
+@media (max-width:680px){.menus ul{grid-template-columns:minmax(0,1fr)}}
+.nosotros{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px clamp(32px,6vw,96px);align-items:center;background:var(--crema);padding-top:clamp(88px,10vw,140px)}
+.nosotros h2{color:var(--vino)}
+.nosotros h2+p{margin-top:22px;font-size:1.3rem;line-height:1.42;max-width:34ch}
+.nosotros p+p{margin-top:14px;max-width:44ch}
+.nosotros figcaption{font-size:15px;margin-top:12px}
+@media (max-width:860px){.nosotros{grid-template-columns:minmax(0,1fr)}}
+.lugar{background:var(--yema);padding-bottom:28px;--boton:#430a20}
+.lugar .dos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px 64px;align-items:end}
+.lugar .dir{font:400 clamp(1.6rem,2.7vw,2.4rem)/1.15 var(--tf);margin-top:22px}
+.lugar dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgb(67 10 32/.4);font-variant-numeric:tabular-nums}
+.lugar dt{font-weight:700}
+footer{margin-top:60px;font-size:14px}
+@media (max-width:860px){.lugar .dos{grid-template-columns:minmax(0,1fr)}}
+.servicio{background:var(--crema);padding-top:clamp(88px,10vw,140px)}
+.servicio h2{color:var(--vino)}
+.explica{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,64px);margin-top:44px}
+.explica p{margin-top:10px;max-width:40ch}
+@media (max-width:760px){.explica{grid-template-columns:minmax(0,1fr)}}
+/* la calculadora está servida sobre un mantel a cuadros */
+.calcular{background-color:#fff3f1;background-image:linear-gradient(90deg,rgb(240 120 146/.42) 50%,transparent 50%),linear-gradient(rgb(240 120 146/.42) 50%,transparent 50%);background-size:72px 72px}
+.mesa{background:#fff;border-radius:34px;padding:clamp(24px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,5vw,88px);align-items:start}
+.mesa h2{color:var(--vino);font-size:clamp(2.4rem,4.8vw,4.3rem)}
+.mesa h2+p{margin:16px 0 26px;max-width:40ch}
+.mesa .seg+.seg{margin-top:20px}
+.cuenta{background:var(--rosa);border-radius:26px;padding:clamp(20px,2.6vw,36px)}
+.cuenta small{display:block;font-size:15px;font-weight:400}
+@media (max-width:860px){.mesa{grid-template-columns:minmax(0,1fr)}}
+.dudas,.consulta{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(40px,7vw,112px);align-items:start}
+.dudas{background:var(--crema);padding-top:clamp(28px,4vw,56px)}
+.dudas h2{font-size:clamp(2.5rem,5vw,4.6rem);color:var(--vino)}
+.consulta{background:var(--vino);color:#fff;--globo:#fff;--resp:#ffd9e0;--resp-t:#430a20;--acento:#ffc24a;--sobre:#430a20;--boton:#ffc24a;--boton-t:#430a20}
+.consulta h2{color:var(--rosa)}
+.consulta h2+p{margin-top:18px;font-size:1.15rem;max-width:38ch}
+@media (max-width:860px){.dudas,.consulta{grid-template-columns:minmax(0,1fr)}}
+.fotos{background:var(--crema);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,28px);padding:0 var(--borde) clamp(40px,5vw,72px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<script>
+/* avisa a la galería que la página cargó */if(parent!==self)parent.postMessage('capas-lista','*');
+/* si todavía no está la foto, queda el lugar marcado */
+function falta(i){var d=document.createElement('div');d.className='hueco';d.textContent='Acá va una foto: '+i.alt.toLowerCase();var s=i.parentNode.querySelector('small');if(s)s.remove();i.replaceWith(d)}
+</script>
+</head>
+<body>
+<header class="barra">
+  <a class="logo" href="#inicio">Mantel</a>
+  <nav aria-label="Partes de la página">
+    <a href="#menus">Menús</a>
+    <a href="#calcular">Cuánto pedir</a><a href="#nosotros">Nosotros</a><a href="#dudas">Preguntas</a><a href="#donde">Dónde</a>
+  </nav>
+  <a href="#consulta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Presupuesto</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div>
+    <h1>Vos invitás, nosotros cocinamos</h1>
+    <p>Catering para cumpleaños, casamientos y reuniones de trabajo en la Ciudad de Buenos Aires.</p>
+    <a class="boton" href="#consulta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir presupuesto</a>
+  </div>
+  <img src="../img/mantel-escena.webp" width="1400" height="1100" alt="Escena en 3D: una mesa con mantel a cuadros, una torre de bocados, flores y el cartel de Mantel">
+</section>
+
+<section class="bloque menus onda" id="menus" aria-labelledby="t-men">
+  <h2 id="t-men">Cuatro menús</h2>
+  <ul>
+    <li><h3>Desayuno de trabajo</h3><p>Café, jugo, medialunas, fruta y sándwiches chicos.</p><b>$12.500</b></li>
+    <li><h3>Cumpleaños</h3><p>Empanadas, mini hamburguesas, brochetas, algo dulce y bebidas.</p><b>$21.000</b></li>
+    <li><h3>Cóctel</h3><p>Diez bocados por persona, fríos y calientes, servidos en bandeja.</p><b>$26.000</b></li>
+    <li><h3>Mesa dulce</h3><p>Tarteletas, macarons, cupcakes y fruta, con la mesa armada.</p><b>$11.500</b></li>
+  </ul>
+  <p>Precios por persona, desde 15 invitados. Incluyen el armado de la mesa. También preparamos opciones vegetarianas y sin lácteos.</p>
+</section>
+<section class="bloque servicio" aria-labelledby="t-ser">
+  <h2 id="t-ser">Cómo trabajamos</h2>
+  <div class="explica">
+    <div><h3>Elegís el menú</h3><p>Nos contás qué festejás y cuántos son. Te armamos una propuesta con precio cerrado.</p></div>
+    <div><h3>Cocinamos ese día</h3><p>Todo sale de nuestra cocina pocas horas antes. Lo frío llega frío y lo caliente se termina en el lugar.</p></div>
+    <div><h3>Armamos y levantamos</h3><p>Llegamos una hora antes con las bandejas y el mantel. Al final nos llevamos todo.</p></div>
+  </div>
+</section>
+
+<section class="bloque calcular" id="calcular" aria-labelledby="t-cal">
+  <div class="mesa">
+    <div>
+      <h2 id="t-cal">¿Cuánta comida pido?</h2>
+      <p>Decinos qué festejás, cuánto dura y cuántos son. Te mostramos una cantidad que alcanza sin que sobre de más.</p>
+      <div id="elige-evento">
+      <fieldset class="seg"><legend>¿Qué es?</legend>
+        <label><input type="radio" name="tipo" value="cumple" checked><span>Cumpleaños</span></label>
+        <label><input type="radio" name="tipo" value="casamiento"><span>Casamiento</span></label>
+        <label><input type="radio" name="tipo" value="trabajo"><span>Reunión de trabajo</span></label>
+      </fieldset>
+      <fieldset class="seg"><legend>¿Cuánto dura?</legend>
+        <label><input type="radio" name="dura" value="2"><span>2 horas</span></label>
+        <label><input type="radio" name="dura" value="3" checked><span>3 horas</span></label>
+        <label><input type="radio" name="dura" value="5"><span>5 horas</span></label>
+      </fieldset>
+      </div>
+      <p class="gente"><output id="n-gente" for="gente">30</output><label for="gente">invitados</label></p>
+      <input type="range" id="gente" min="10" max="150" step="5" value="30">
+    </div>
+    <div class="cuenta" aria-live="polite">
+      <ul id="lista-cuenta"></ul>
+      <p class="total"><span>Total</span><span id="total-cuenta"></span></p>
+      <p class="guia" id="por-persona"></p>
+      <button type="button" class="boton" id="mandar-cuenta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir presupuesto por esto</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="bloque nosotros" id="nosotros" aria-labelledby="t-nos">
+  <div>
+    <h2 id="t-nos">Quiénes somos</h2>
+    <p>Una cocina de Villa Urquiza que trabaja solo para eventos.</p>
+    <p>Hacemos la comida el mismo día, la llevamos, armamos la mesa y nos quedamos hasta que esté todo servido.</p>
+    <div style="margin-top:28px"><div class="foto"><img src="../img/fotos/mantel-cocina.webp" width="1200" height="900" loading="lazy" alt="Manos terminando los platos en la cocina" onerror="falta(this)"><small>Foto de ejemplo</small></div></div>
+  </div>
+  <figure><div class="fachada"><img src="../img/local-mantel.webp" width="900" height="900" loading="lazy" alt="El frente de Mantel en 3D: local rosa con toldo a rayas, balcones con flores y torres de bocados en la vidriera"><img class="noche" id="hs-noche" src="../img/local-mantel-noche.webp" width="900" height="900" loading="lazy" alt="" onerror="this.remove()"></div>
+    <div class="hs">
+      <div class="hs-fila"><output id="hs-reloj" for="hs-rango hs-dia">12:00</output><select id="hs-dia" aria-label="Día de la semana"></select></div>
+      <input id="hs-rango" type="range" min="0" max="1439" step="1" value="720" aria-label="Hora del día">
+      <p class="hs-estado" id="hs-estado" aria-live="polite"></p>
+      <button type="button" id="hs-ahora" hidden>Volver a la hora actual</button>
+    </div>
+  </figure>
+</section>
+<div class="fotos">
+  <div class="foto"><img src="../img/fotos/mantel-mesa.webp" width="1200" height="900" loading="lazy" alt="Una mesa larga al aire libre, lista para un festejo" onerror="falta(this)"><small>Foto de ejemplo</small></div>
+  <div class="foto"><img src="../img/fotos/mantel-buffet.webp" width="1200" height="900" loading="lazy" alt="Una mesa con ensaladas y platos para compartir" onerror="falta(this)"><small>Foto de ejemplo</small></div>
+</div>
+
+<section class="bloque dudas" id="dudas" aria-labelledby="t-dud">
+  <h2 id="t-dud">Preguntas frecuentes</h2>
+  <div>
+    <details><summary>¿Con cuánta anticipación reservo?</summary><p>Una semana como mínimo. Para casamientos o fines de semana de diciembre, conviene un mes antes.</p></details>
+    <details><summary>¿Llevan mozos y vajilla?</summary><p>Sí, si lo necesitás. Se cotizan aparte, según la cantidad de invitados y las horas.</p></details>
+    <details><summary>¿Tienen opciones sin gluten?</summary><p>Tenemos bocados sin gluten que llegan en una caja cerrada. Avisanos cuántas personas los necesitan.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>El 40 % para reservar la fecha y el resto el día anterior, en efectivo o por transferencia.</p></details>
+  </div>
+</section>
+<section class="bloque consulta" id="consulta" aria-labelledby="t-con">
+  <div><h2 id="t-con">¿Qué festejás?</h2><p>Respondé estas preguntas y te queda el mensaje escrito, listo para mandar por WhatsApp.</p></div>
+  <div class="chat" id="chat" aria-live="polite"></div>
+</section>
+</main>
+
+<section class="bloque lugar" id="donde" aria-labelledby="t-donde">
+  <div class="dos">
+    <div>
+      <h2 id="t-donde">Vení a probar</h2>
+      <p class="dir">Av. Las Magnolias 880,<br>Villa Urquiza, Buenos Aires</p>
+      <a class="boton" href="#consulta"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir presupuesto</a>
+    </div>
+    <dl aria-label="Horarios de la cocina">
+      <div><dt>Martes a viernes</dt><dd>10 a 19</dd></div>
+      <div><dt>Sábado</dt><dd>9 a 14</dd></div>
+      <div><dt>Domingo y lunes</dt><dd>Solo eventos</dd></div>
+    </dl>
+  </div>
+  <footer>Negocio de ejemplo. Los mensajes de WhatsApp le llegan a Capas. Los precios son de ejemplo.</footer>
+</section>
+<!-- pie de Capas: va en todas las paginas que hace el estudio -->
+<style>
+.firma-capas{--b:clamp(20px,5vw,72px);clear:both;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px clamp(24px,4vw,56px);align-items:center;padding:36px var(--b) 32px;background:#143a2e;color:#fff;font:400 16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;text-align:left}
+.firma-capas *{margin:0;max-width:none;letter-spacing:normal}
+.firma-capas .fc-marca{display:flex;align-items:center;gap:10px;font-size:24px;line-height:1;font-weight:800}
+.firma-capas .fc-marca svg{width:36px;height:36px;flex:none}
+.firma-capas .fc-lema{font-size:16px;color:#fff;text-wrap:pretty}
+.firma-capas a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;background:#ffcf33;color:#14231c;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.firma-capas a:hover{background:#ffdc66}
+.firma-capas a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.firma-capas .fc-legal{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.28);font-size:14px;color:#dfe9e3;text-wrap:pretty}
+@media(max-width:760px){.firma-capas{grid-template-columns:minmax(0,1fr);justify-items:start}.firma-capas .fc-legal{width:100%}}
+</style>
+<div class="firma-capas" role="contentinfo" aria-label="Página hecha por Capas">
+  <p class="fc-marca"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3l14 7-14 7-14-7z" fill="#ffcf33"/><path d="M3 17l14 7 14-7M3 24l14 7 14-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Capas</p>
+  <p class="fc-lema">Esta página la hizo Capas. Creamos páginas web para negocios y pymes, con escenas 3D propias y pedidos por WhatsApp.</p>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20de%20Mantel%20y%20quiero%20una%20para%20mi%20negocio."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quiero mi página</a>
+  <p class="fc-legal">© <span id="fc-anio">2026</span> Capas. Todos los derechos reservados. El diseño, las escenas 3D y el código de esta página son obra de Capas. No se pueden copiar, modificar ni usar en otro sitio sin su autorización por escrito.</p>
+</div>
+<script>document.getElementById('fc-anio').textContent=Math.max(2026,new Date().getFullYear())</script>
+
+<script>
+var WA='https://wa.me/5493517898772?text='+encodeURIComponent('Estoy probando el ejemplo de Capas (Mantel, Profesional).\n\n');
+var pesos=function(n){return '$'+n.toLocaleString('es-AR')};
+var HORARIO=[[],[],[[10,19]],[[10,19]],[[10,19]],[[10,19]],[[9,14]]];
+/* barra de horario. Abre en la hora real de Argentina. HORARIO: de domingo a sábado, en horas */
+(function(){
+  var HORARIO=window.HORARIO;
+  var DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  var $=function(id){return document.getElementById(id)},rango=$('hs-rango'),sel=$('hs-dia'),vivo=true,hoy=-1;
+  var FMT=new Intl.DateTimeFormat('en-US',{timeZone:'America/Argentina/Buenos_Aires',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  function ahora(){
+    var p={};FMT.formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    return {dia:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),min:+p.hour*60+ +p.minute};
+  }
+  function hora(h){h=Math.round(h*60);return Math.floor(h/60)+':'+('0'+h%60).slice(-2)}
+  function lista(){
+    var v=sel.value;sel.innerHTML='';
+    [1,2,3,4,5,6,0].forEach(function(d){sel.add(new Option((d===hoy?'Hoy, ':'')+(d===hoy?DIAS[d]:DIAS[d][0].toUpperCase()+DIAS[d].slice(1)),d))});
+    if(v!=='')sel.value=v;
+  }
+  function estado(d,h){
+    var i,t,k;
+    for(i=0;i<HORARIO[d].length;i++){t=HORARIO[d][i];if(h>=t[0]&&h<t[1])return 'Abierto. Cierra a '+(t[1]===24?'la medianoche':'las '+hora(t[1]))+'.'}
+    var cola=' Escribinos igual por WhatsApp.';
+    for(i=0;i<HORARIO[d].length;i++)if(h<HORARIO[d][i][0])return 'Cerrado. Abre a las '+hora(HORARIO[d][i][0])+'.'+cola;
+    for(k=1;k<8;k++){t=HORARIO[(d+k)%7];if(t.length)return 'Cerrado. Abre el '+DIAS[(d+k)%7]+' a las '+hora(t[0][0])+'.'+cola}
+  }
+  function pintar(){
+    var m=+rango.value,h=m/60,txt=hora(h),e=estado(+sel.value,h),n=$('hs-noche');
+    var t=Math.min(1,Math.max(0,h<12?(8-h)/3:(h-17)/4));t=t*t*(3-2*t);
+    $('hs-reloj').textContent=txt;
+    rango.style.setProperty('--p',m/1439*100+'%');
+    rango.setAttribute('aria-valuetext',DIAS[sel.value]+', '+txt);
+    if(n)n.style.opacity=t;
+    if($('hs-estado').textContent!==e)$('hs-estado').textContent=e;
+    $('hs-ahora').hidden=vivo;
+  }
+  function real(){
+    var a=ahora();
+    if(a.dia!==hoy){hoy=a.dia;lista()}
+    if(vivo){sel.value=a.dia;rango.value=a.min;pintar()}
+  }
+  function mover(){vivo=false;pintar()}
+  rango.addEventListener('input',mover);
+  sel.addEventListener('change',mover);
+  rango.addEventListener('keydown',function(e){
+    var d={ArrowRight:15,ArrowUp:15,ArrowLeft:-15,ArrowDown:-15}[e.key];
+    if(d){e.preventDefault();rango.value=+rango.value+d;mover()}
+  });
+  $('hs-ahora').addEventListener('click',function(){rango.focus({preventScroll:true});vivo=true;real()});
+  real();setInterval(real,10000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)real()});
+})();
+/* asistente de WhatsApp: hace las preguntas y deja el mensaje escrito.
+   cfg: {pasos, final, mensaje(respuestas), antes(), reiniciar}
+   pasos: lista, o función(respuestas) que la devuelve. Cada paso: [clave, pregunta, [opciones], {tipo, valida(v), ver(v), saltar, ejemplo, varias}]
+   varias: se pueden marcar varias opciones; la respuesta es una lista
+   antes(respuestas): si devuelve texto, se muestra eso en lugar de las preguntas (por ejemplo, pedido vacío)
+   devuelve {pintar(), poner({clave:valor}), leer(clave)} */
+function asistente(id, cfg){
+  var caja=document.getElementById(id), r={}, marcas=[], error='';
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
+  function pintar(foco){
+    var previo=caja.querySelector('form input'), quien=previo&&previo.form.dataset.k, valor=previo&&previo.value;
+    var antes=cfg.antes&&cfg.antes(r); if(antes){caja.innerHTML=antes;return}
+    var pasos=typeof cfg.pasos==='function'?cfg.pasos(r):cfg.pasos, h='', i, hubo=Object.keys(r).length>0;
+    for(i=0;i<pasos.length;i++){
+      var p=pasos[i], k=p[0], x=p[3]||{}; h+='<p class="globo">'+p[1]+'</p>';
+      if(r[k]&&x.valida&&x.valida(r[k])){error=x.valida(r[k]);delete r[k]}
+      if(!r[k]){
+        h+= x.varias ? '<div class="opciones varias" role="group" aria-label="'+esc(p[1])+'">'+p[2].map(function(o){return '<button type="button" data-marca="'+esc(o)+'" aria-pressed="'+(marcas.indexOf(o)>-1)+'">'+esc(o)+'</button>'}).join('')+'</div><button type="button" class="boton" data-listo="'+k+'" style="margin-top:0">Seguir</button>'
+          : p[2] ? '<div class="opciones">'+p[2].map(function(o){return '<button type="button" data-k="'+k+'" data-v="'+esc(o)+'">'+esc(o)+'</button>'}).join('')+'</div>'
+          : '<form class="opciones" novalidate data-k="'+k+'"><input type="'+(x.tipo||'text')+'" maxlength="'+(x.tipo?20:160)+'" placeholder="'+esc(x.ejemplo||'')+'" aria-label="'+esc(p[1])+'"><button>Seguir</button>'+(x.saltar?'<button type="button" data-k="'+k+'" data-v="'+esc(x.saltar)+'">'+esc(x.saltar)+'</button>':'')+'</form>';
+        if(error)h+='<p class="aviso" role="alert">'+esc(error)+'</p>';
+        break;
+      }
+      hubo=true; h+='<p class="resp">'+esc(x.ver?x.ver(r[k]):x.varias?r[k].join(', '):r[k])+'</p>';
+    }
+    if(i===pasos.length) h+='<p class="globo">'+cfg.final+'</p><p class="globo borrador">'+esc(cfg.mensaje(r))+'</p><a class="boton" target="_blank" rel="noopener" href="'+WA+encodeURIComponent(cfg.mensaje(r))+'"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Mandar por WhatsApp</a>';
+    if(hubo) h+='<button type="button" class="reiniciar">'+(cfg.reiniciar||'Empezar de nuevo')+'</button>';
+    caja.innerHTML=h; error='';
+    var nuevo=caja.querySelector('form input'); if(nuevo&&valor&&nuevo.form.dataset.k===quien)nuevo.value=valor;
+    if(foco){ var s=caja.querySelector('.opciones button, .opciones input, a.boton'); if(s)s.focus({preventScroll:true}); }
+  }
+  caja.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b||b.type==='submit')return;
+    if(b.dataset.marca){ var m=marcas.indexOf(b.dataset.marca); if(m<0)marcas.push(b.dataset.marca); else marcas.splice(m,1); b.setAttribute('aria-pressed',m<0); var av=caja.querySelector('.aviso'); if(av)av.remove(); return }
+    if(b.dataset.listo){ if(marcas.length){r[b.dataset.listo]=marcas;marcas=[]} else error='Elegí al menos una opción.' }
+    else if(b.classList.contains('reiniciar')){r={};marcas=[]} else r[b.dataset.k]=b.dataset.v;
+    pintar(true);
+  });
+  caja.addEventListener('submit',function(e){ e.preventDefault();
+    var k=e.target.dataset.k, v=e.target.querySelector('input').value.trim();
+    if(v)r[k]=v; else error='Completá este dato para seguir.';
+    pintar(true) });
+  pintar();
+  return {pintar:function(){pintar()}, poner:function(d){for(var k in d)r[k]=d[k];pintar()}, leer:function(k){return r[k]}};
+}
+/* la fecha del evento: una semana de anticipación */
+var fecha=function(v){return new Date(v+'T12:00')};
+var verFecha=function(v){return fecha(v).toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
+function malaFecha(v){
+  var hoy=fecha(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires'}).format(new Date())),d=Math.round((fecha(v)-hoy)/864e5);
+  return isNaN(d)?'Elegí un día.':d<0?'Ese día ya pasó. Elegí otro.':d<7?'Necesitamos una semana de anticipación. Elegí otro día.':'';
+}
+/* catálogo: [clave, nombre, detalle, precio] */
+var BOCADOS=[['canapes','Canapés de salmón','La docena',21600],['brochetas','Brochetas caprese','La docena',16800],['empanadas','Empanadas de carne','La docena',21000],['volovanes','Volovanes de verdura','La docena',18000],
+  ['hamburguesas','Mini hamburguesas','La docena',28800],['picada','Tabla de picada','Para 10 personas',78000],['bruschettas','Bruschettas de tomate','La docena',17400],['quiches','Mini tartas','La docena',22800],
+  ['tarteletas','Tarteletas de fruta','La docena',24000],['macarons','Macarons','La docena',26400],['fruta','Bandeja de fruta','Para 10 personas',32000],['limonada','Limonada con menta','Jarra de 2 litros',8500]];
+/* los menús salen de la lista de arriba, así siempre son los mismos */
+var MENUS=[].map.call(document.querySelectorAll('.menus h3'),function(s){return s.textContent});
+var CUENTA='Lo que calculé', charla=asistente('chat',{
+  pasos:function(r){
+    var q=r.que||[], p=[['que','¡Hola! ¿Qué necesitás para tu evento? Podés elegir varias cosas.',MENUS.concat('Mozos','Vajilla y manteles','Otra cosa'),{varias:true}]];
+    if(q.indexOf('Otra cosa')>-1)p.push(['otra','Contanos qué necesitás.',null,{ejemplo:'Ej.: una torta para 40'}]);
+    if(!r.cuenta)p.push(['gente','¿Cuántos invitados son?',['Hasta 20','De 21 a 50','De 51 a 100','Más de 100']]);
+    p.push(['dia','¿Qué día es?',null,{tipo:'date',valida:malaFecha,ver:verFecha}],['donde','¿En qué barrio?',null,{ejemplo:'Ej.: Belgrano'}],['nombre','¿Cómo te llamás?']);
+    return p;
+  },
+  final:'Listo. Este es tu mensaje:',
+  mensaje:function(r){
+    return 'Hola Mantel, soy '+r.nombre+'. Quiero un presupuesto para un evento.\nNecesito:'+r.que.map(function(x){return '\n- '+(x==='Otra cosa'?x+': '+r.otra:x===CUENTA?r.cuenta:x)}).join('')
+      +(r.cuenta?'':'\nInvitados: '+r.gente.toLowerCase())+'\nDía: '+verFecha(r.dia)+'\nBarrio: '+r.donde;
+  }
+});
+/* lo calculado pasa al asistente: sale en el mismo mensaje, junto con lo que ya se haya elegido */
+function encargar(c){
+  var ya=(charla.leer('que')||[]).filter(function(x){return x!==CUENTA});
+  charla.poner({que:ya.concat(CUENTA),cuenta:'Comida para '+c.evento+':\n'+c.items.map(function(x){return '   '+x.t}).join('\n')+'\n   Total aproximado: '+pesos(c.total)});
+  document.getElementById('consulta').scrollIntoView();
+}
+
+/* cuánta comida: bocados por persona según las horas, repartidos entre lo que va con cada evento */
+(function(){
+  var $=function(i){return document.getElementById(i)}, cuenta;
+  var SALADO={2:7,3:10,5:14}, DULCE={2:2,3:3,5:4};
+  var TIPO={cumple:['un cumpleaños',['empanadas','hamburguesas','brochetas'],['tarteletas']],casamiento:['un casamiento',['canapes','bruschettas','quiches','brochetas'],['macarons','tarteletas']],trabajo:['una reunión de trabajo',['volovanes','quiches','canapes'],['tarteletas']]};
+  function pintar(){
+    var n=+$('gente').value,h=+document.querySelector('[name=dura]:checked').value,t=TIPO[document.querySelector('[name=tipo]:checked').value],items=[],total=0;
+    var suma=function(k,c){var b=BOCADOS.find(function(x){return x[0]===k}),s=c*b[3];total+=s;
+      var u=/docena/.test(b[2])?(c>1?c+' docenas':'1 docena'):c+(c>1?' jarras':' jarra')+' de 2 litros';
+      items.push({k:k,c:c,s:s,n:b[1],u:u,t:b[1]+': '+u})};
+    t[1].forEach(function(k){suma(k,Math.ceil(n*SALADO[h]/t[1].length/12))});
+    t[2].forEach(function(k){suma(k,Math.ceil(n*DULCE[h]/t[2].length/12))});
+    suma('limonada',Math.ceil(n*.2*h/2));
+    $('n-gente').textContent=n;
+    $('lista-cuenta').innerHTML=items.map(function(x){return '<li><span>'+x.n+'<small>'+x.u+'</small></span><span>'+pesos(x.s)+'</span></li>'}).join('');
+    $('total-cuenta').textContent=pesos(total);
+    $('por-persona').textContent='Son '+pesos(Math.round(total/n/100)*100)+' por persona. Es una guía, con precios de ejemplo. Lo ajustamos con vos.';
+    cuenta={evento:t[0]+' de '+n+' invitados, '+h+' horas',items:items,total:total};
+    if(window.cambioCuenta)cambioCuenta();
+  }
+  $('gente').addEventListener('input',pintar);$('elige-evento').addEventListener('change',pintar);
+  $('mandar-cuenta').addEventListener('click',function(){encargar(cuenta)});pintar();
+})();
+</script>
+</body>
+</html>

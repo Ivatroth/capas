@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miga, panadería</title>
+<meta name="claude:search" content="Sitio de ejemplo de una panadería de barrio, versión Básica, creado por Capas para mostrar qué incluye ese plan.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gloock&display=swap">
+<style>
+:root{color-scheme:light;--manteca:#f6c945;--tinta:#2b1608;--blanco:#fff;--borde:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--manteca);color:var(--tinta);font:400 17px/1.55 Figtree,system-ui,sans-serif}
+::selection{background:var(--tinta);color:var(--manteca)}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1;text-wrap:balance}
+h2{font-size:clamp(2.8rem,7vw,6rem);letter-spacing:-.02em}
+img{display:block;max-width:100%;height:auto}
+
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px var(--borde)}
+header p{font-weight:600}
+header a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+.portada{position:relative;overflow-x:clip;padding:0 var(--borde) clamp(40px,6vw,80px)}
+h1{font-size:40vw;line-height:.82;letter-spacing:-.035em;margin-left:-.03em;padding-top:.02em}
+.pan{position:absolute;right:-10vw;top:19vw;width:66vw;pointer-events:none;animation:sube 1.3s cubic-bezier(.16,1,.3,1) both}
+@keyframes sube{from{transform:translate(5%,9%) rotate(5deg)}to{transform:none}}
+.ahora{position:relative;width:min(34vw,460px);margin-top:clamp(40px,6vw,88px);min-height:24vw}
+.estado{font:400 clamp(2rem,3.6vw,3.25rem)/1.05 Gloock,Georgia,serif;text-wrap:balance}
+.ahora p+p{margin-top:12px;max-width:34ch}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--tinta);color:var(--blanco);font:700 1.05rem Figtree,sans-serif;text-decoration:none;margin-top:24px;border:0;cursor:pointer;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.boton:hover{transform:translateY(-2px)}
+.sin-pan .pan{display:none}
+.sin-pan .ahora{min-height:0;width:min(100%,560px)}
+
+.donde ::selection{background:var(--manteca);color:var(--tinta)}
+
+.hacemos{background:var(--blanco);padding:clamp(56px,8vw,112px) var(--borde)}
+.columnas{display:grid;grid-template-columns:1fr 1fr;gap:56px clamp(40px,8vw,128px);margin-top:48px}
+.columnas h3{font-size:2rem;padding-bottom:12px;border-bottom:3px solid var(--tinta)}
+.precios{list-style:none}
+.precios li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid #e4d9d0}
+.precios b{font:400 1.55rem/1.1 Gloock,serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.precios small{display:block;font-size:15px;color:#6b5041}
+
+
+.donde{background:var(--tinta);color:var(--blanco);padding:clamp(56px,8vw,112px) var(--borde) 32px}
+.donde .dos{display:grid;grid-template-columns:6fr 5fr;gap:48px clamp(40px,7vw,112px)}
+.direccion{font:400 clamp(1.7rem,3vw,2.5rem)/1.15 Gloock,serif;margin-top:24px}
+.donde .dos p+p{margin-top:16px}
+.horarios{list-style:none;align-self:end}
+.donde .boton{background:var(--manteca);color:var(--tinta);margin-top:28px}
+.horarios li{display:flex;justify-content:space-between;gap:16px;padding:10px 16px;border-bottom:1px solid #6d5243;font-variant-numeric:tabular-nums}
+footer{margin-top:64px;font-size:14px;color:#e8d9cc}
+
+@media (max-width:860px){
+  h1{font-size:38.5vw}
+  .pan{position:relative;right:auto;top:auto;width:122vw;max-width:none;margin:-8vw 0 0 calc(3vw - var(--borde))}
+  .ahora{width:auto;margin-top:8px;min-height:0;max-width:520px}
+  .columnas,.donde .dos{grid-template-columns:1fr}
+}
+.nosotros{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(32px,6vw,96px);align-items:center;background:var(--manteca);padding:clamp(56px,8vw,112px) var(--borde)}
+.nosotros img{display:block;width:100%;height:auto}
+.nosotros figcaption{font-size:15px;margin-top:12px}
+.nosotros img{background:var(--blanco);border-radius:24px}
+.nosotros h2+p{margin-top:24px;font-size:1.3rem;line-height:1.45;max-width:34ch}
+.nosotros p+p{margin-top:16px;max-width:44ch}
+@media (max-width:860px){.nosotros{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:861px){
+  h1{font-size:32vw}
+  .pan{top:16vw;right:-3vw;width:54vw}
+  .ahora{margin-top:clamp(56px,8vw,124px);min-height:26vw}
+}
+.hueco{display:grid;place-items:center;text-align:center;padding:16px;background:repeating-linear-gradient(135deg,#ecdcc9 0 14px,#f3e7d8 14px 28px);color:var(--tinta);font-weight:700;font-size:16px;line-height:1.35}
+.foto{position:relative;overflow:hidden;border-radius:24px;aspect-ratio:4/3;background:#ecdcc9}
+.foto img,.foto .hueco{width:100%;height:100%;object-fit:cover;border-radius:0}
+.foto small{position:absolute;left:10px;bottom:10px;background:var(--tinta);color:var(--blanco);font-size:14px;line-height:1;padding:7px 10px;border-radius:99px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<script>
+/* avisa a la galería que la página cargó */if(parent!==self)parent.postMessage('capas-lista','*');
+/* si todavía no está la foto, queda el lugar marcado */
+function falta(i){var d=document.createElement('div');d.className='hueco';d.textContent='Acá va una foto: '+i.alt.toLowerCase();var s=i.parentNode.querySelector('small');if(s)s.remove();i.replaceWith(d)}
+</script>
+</head>
+<body>
+<header>
+  <p>Panadería de barrio</p>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Estoy%20probando%20el%20ejemplo%20de%20Capas%20%28Miga%2C%20Básica%29.%0A%0AHola%20Miga%2C%20quiero%20hacer%20un%20encargo."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Encargar</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <h1>Miga</h1>
+  <img class="pan" src="../img/miga-simple.webp" width="1400" height="1100" alt="Pan de campo de corteza dorada" onerror="document.body.classList.add('sin-pan')">
+  <div class="ahora">
+    <p class="estado">Pan recién horneado, de martes a domingo</p>
+    <p>Amasamos en el local y horneamos cuatro veces por día.</p>
+    <a class="boton" target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Estoy%20probando%20el%20ejemplo%20de%20Capas%20%28Miga%2C%20Básica%29.%0A%0AHola%20Miga%2C%20quiero%20hacer%20un%20encargo."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Encargar por WhatsApp</a>
+  </div>
+</section>
+
+
+<section class="hacemos" id="hacemos" aria-labelledby="t-hacemos">
+  <h2 id="t-hacemos">Lo que hacemos</h2>
+  <div class="columnas">
+    <div>
+      <h3>Panes</h3>
+      <ul class="precios">
+        <li><span>Pan francés<small>El kilo</small></span><b>$3.200</b></li>
+        <li><span>Pan de campo<small>Pieza de 800 g, masa madre</small></span><b>$4.500</b></li>
+        <li><span>Baguette<small>Unidad</small></span><b>$1.800</b></li>
+        <li><span>Pan de salvado y semillas<small>Pieza de 500 g</small></span><b>$3.600</b></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Facturas y dulces</h3>
+      <ul class="precios">
+        <li><span>Medialunas de manteca<small>La docena</small></span><b>$9.600</b></li>
+        <li><span>Facturas surtidas<small>La docena</small></span><b>$9.000</b></li>
+        <li><span>Pasta frola<small>Membrillo o batata, entera</small></span><b>$11.000</b></li>
+        <li><span>Sándwiches de miga<small>La docena, jamón y queso</small></span><b>$12.500</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+
+<section class="nosotros" id="nosotros" aria-labelledby="t-nos">
+  <figure><div class="foto"><img src="../img/fotos/miga-local.webp" width="1200" height="900" loading="lazy" alt="La vidriera de la panadería" onerror="falta(this)"><small>Foto de ejemplo</small></div><figcaption>En tu página, acá va la foto real de tu local, de tu equipo o tuya.</figcaption></figure>
+  <div>
+    <h2 id="t-nos">Quiénes somos</h2>
+    <p>Somos una panadería de barrio. Amasamos a la madrugada y horneamos cuatro veces por día.</p>
+    <p>Trabajamos con masa madre y manteca. Cuando se termina una horneada, esperamos la siguiente.</p>
+  </div>
+</section>
+
+
+
+
+<section class="donde" id="donde" aria-labelledby="t-donde">
+  <div class="dos">
+    <div>
+      <h2 id="t-donde">Pasá a buscarlo</h2>
+      <p class="direccion">Los Aromos 1240,<br>Villa del Parque, Buenos Aires</p>
+      <p>A media cuadra de la plaza. Si venís temprano, las medialunas salen a las 7.</p>
+      <a class="boton" target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Estoy%20probando%20el%20ejemplo%20de%20Capas%20%28Miga%2C%20Básica%29.%0A%0AHola%20Miga%2C%20quiero%20hacer%20un%20encargo."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Encargar por WhatsApp</a>
+    </div>
+    <ul class="horarios" aria-label="Horarios">
+      <li><span>Martes a sábado</span><span>7 a 20</span></li>
+      <li><span>Domingo</span><span>8 a 13</span></li>
+      <li><span>Lunes</span><span>Cerrado</span></li>
+    </ul>
+  </div>
+  <footer>Negocio de ejemplo. Los mensajes de WhatsApp le llegan a Capas. Los precios son de ejemplo.</footer>
+</section>
+<!-- pie de Capas: va en todas las paginas que hace el estudio -->
+<style>
+.firma-capas{--b:clamp(20px,5vw,72px);clear:both;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px clamp(24px,4vw,56px);align-items:center;padding:36px var(--b) 32px;background:#143a2e;color:#fff;font:400 16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;text-align:left}
+.firma-capas *{margin:0;max-width:none;letter-spacing:normal}
+.firma-capas .fc-marca{display:flex;align-items:center;gap:10px;font-size:24px;line-height:1;font-weight:800}
+.firma-capas .fc-marca svg{width:36px;height:36px;flex:none}
+.firma-capas .fc-lema{font-size:16px;color:#fff;text-wrap:pretty}
+.firma-capas a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;background:#ffcf33;color:#14231c;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.firma-capas a:hover{background:#ffdc66}
+.firma-capas a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.firma-capas .fc-legal{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.28);font-size:14px;color:#dfe9e3;text-wrap:pretty}
+@media(max-width:760px){.firma-capas{grid-template-columns:minmax(0,1fr);justify-items:start}.firma-capas .fc-legal{width:100%}}
+</style>
+<div class="firma-capas" role="contentinfo" aria-label="Página hecha por Capas">
+  <p class="fc-marca"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3l14 7-14 7-14-7z" fill="#ffcf33"/><path d="M3 17l14 7 14-7M3 24l14 7 14-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Capas</p>
+  <p class="fc-lema">Esta página la hizo Capas. Creamos páginas web para negocios y pymes, con escenas 3D propias y pedidos por WhatsApp.</p>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20de%20Miga%20y%20quiero%20una%20para%20mi%20negocio."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quiero mi página</a>
+  <p class="fc-legal">© <span id="fc-anio">2026</span> Capas. Todos los derechos reservados. El diseño, las escenas 3D y el código de esta página son obra de Capas. No se pueden copiar, modificar ni usar en otro sitio sin su autorización por escrito.</p>
+</div>
+<script>document.getElementById('fc-anio').textContent=Math.max(2026,new Date().getFullYear())</script>
+
+</body>
+</html>

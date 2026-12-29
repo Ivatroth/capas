@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mantel, catering para eventos</title>
+<meta name="claude:search" content="Sitio de ejemplo de un catering para eventos, versión Básica, creado por Capas para mostrar qué incluye ese plan.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700;800&family=Caprasimo&display=swap">
+<style>
+:root{color-scheme:light;--vino:#7a1238;--rosa:#ffd9e0;--crema:#fff6f1;--yema:#ffc24a;--borde:clamp(18px,5vw,76px);
+  --tinta:#430a20;--papel:#fff6f1;--acento:#7a1238;--sobre:#fff;--suave:#ffd9e0;--linea:#e5b3bf;--gris:#76415a;--boton:#7a1238;--boton-t:#fff;--tf:Caprasimo,Georgia,serif;--tw:400;--r:26px;--fondo3d:#ffd9e0}
+/* piezas comunes. Cada página define: --tinta --papel --acento --sobre --suave --linea --gris --boton --boton-t --tf (letra de títulos) --tw --r --borde */
+*{box-sizing:border-box;margin:0;padding:0}
+body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+::selection{background:var(--acento);color:var(--sobre)}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:var(--tf);font-weight:var(--tw);line-height:1;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+button,input,select{font:inherit}
+.bloque{padding:clamp(56px,8vw,112px) var(--borde)}
+.boton{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:8px 28px;border-radius:999px;background:var(--boton);color:var(--boton-t);font-weight:700;font-size:1.05rem;line-height:1.2;text-decoration:none;border:2px solid transparent;cursor:pointer;margin-top:24px;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.boton:hover{transform:translateY(-2px)}
+.hueco{display:grid;place-items:center;text-align:center;padding:16px;background:repeating-linear-gradient(135deg,var(--suave) 0 14px,var(--papel) 14px 28px);color:var(--tinta);font-weight:700;font-size:16px;line-height:1.35}
+.foto{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/3;background:var(--suave)}
+.foto img,.foto .hueco{width:100%;height:100%;object-fit:cover}
+.foto small{position:absolute;left:10px;bottom:10px;background:var(--tinta);color:#fff;font-size:14px;line-height:1;padding:7px 10px;border-radius:99px}
+[hidden]{display:none!important}
+body{background:var(--rosa);color:var(--tinta);font:400 17px/1.55 'Albert Sans',system-ui,sans-serif}
+h2{font-size:clamp(2.7rem,6vw,5.4rem);letter-spacing:-.02em}
+h3{font-size:1.7rem;line-height:1.05}
+.barra{background:var(--rosa)}
+/* borde de mantel: ondas que caen sobre lo que sigue */
+.onda{position:relative}
+.onda::after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;z-index:2;pointer-events:none;background:radial-gradient(circle at 32px -7px,var(--cae) 32px,transparent 32.6px) repeat-x 0 0/64px 26px}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px var(--borde)}
+.barra p{font-weight:700}
+.barra a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.portada{overflow-x:clip;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:8px 32px;padding:0 var(--borde) clamp(40px,5vw,72px)}
+h1{grid-column:1/-1;font-size:clamp(5.4rem,23.5vw,25rem);line-height:.86;letter-spacing:-.045em;color:var(--vino);white-space:nowrap;margin-left:-.03em}
+.portada img{grid-column:2;grid-row:2;align-self:end;position:relative;width:112%;max-width:none;margin:-17% 0 0 -4%;animation:sirve 1s cubic-bezier(.16,1,.3,1) both}
+.portada .lema{font:400 clamp(1.9rem,3.3vw,3.1rem)/1.05 var(--tf);max-width:15ch}
+@media (max-width:860px){.portada{grid-template-columns:minmax(0,1fr)}.portada img{grid-column:1;grid-row:auto;margin:0 0 0 -6%}h1{font-size:25.5vw}}
+@keyframes sirve{from{transform:translateY(-6%) rotate(-3deg)}to{transform:none}}
+.portada p:not(.lema){font-size:1.2rem;max-width:34ch;margin-top:18px}
+.menus{background:var(--vino);color:#fff;--cae:#7a1238}
+.menus h2{color:var(--rosa)}
+.menus ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(32px,7vw,112px);margin-top:clamp(32px,4vw,56px)}
+.menus h3{font-size:clamp(1.8rem,3vw,2.7rem)}
+.menus li p{margin-top:8px;max-width:38ch}
+.menus li b{display:inline-block;margin-top:12px;font-size:1.35rem;font-weight:800;color:var(--yema);font-variant-numeric:tabular-nums}
+.menus>p{margin-top:40px;max-width:60ch}
+.menus ::selection{background:var(--rosa);color:var(--tinta)}
+@media (max-width:680px){.menus ul{grid-template-columns:minmax(0,1fr)}}
+.nosotros{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px clamp(32px,6vw,96px);align-items:center;background:var(--crema);padding-top:clamp(88px,10vw,140px)}
+.nosotros h2{color:var(--vino)}
+.nosotros h2+p{margin-top:22px;font-size:1.3rem;line-height:1.42;max-width:34ch}
+.nosotros p+p{margin-top:14px;max-width:44ch}
+.nosotros figcaption{font-size:15px;margin-top:12px}
+@media (max-width:860px){.nosotros{grid-template-columns:minmax(0,1fr)}}
+.lugar{background:var(--yema);padding-bottom:28px;--boton:#430a20}
+.lugar .dos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px 64px;align-items:end}
+.lugar .dir{font:400 clamp(1.6rem,2.7vw,2.4rem)/1.15 var(--tf);margin-top:22px}
+.lugar dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgb(67 10 32/.4);font-variant-numeric:tabular-nums}
+.lugar dt{font-weight:700}
+footer{margin-top:60px;font-size:14px}
+@media (max-width:860px){.lugar .dos{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<script>
+/* avisa a la galería que la página cargó */if(parent!==self)parent.postMessage('capas-lista','*');
+/* si todavía no está la foto, queda el lugar marcado */
+function falta(i){var d=document.createElement('div');d.className='hueco';d.textContent='Acá va una foto: '+i.alt.toLowerCase();var s=i.parentNode.querySelector('small');if(s)s.remove();i.replaceWith(d)}
+</script>
+</head>
+<body>
+<header class="barra">
+  <p>Catering para eventos</p>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Estoy%20probando%20el%20ejemplo%20de%20Capas%20%28Mantel%2C%20Básica%29.%0A%0AHola%20Mantel%2C%20quiero%20un%20presupuesto%20para%20un%20evento."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Escribinos</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <h1>Mantel</h1>
+  <div>
+    <p class="lema">Vos invitás, nosotros cocinamos</p>
+    <p>Catering para cumpleaños, casamientos y reuniones de trabajo en la Ciudad de Buenos Aires.</p>
+    <a class="boton" target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Estoy%20probando%20el%20ejemplo%20de%20Capas%20%28Mantel%2C%20Básica%29.%0A%0AHola%20Mantel%2C%20quiero%20un%20presupuesto%20para%20un%20evento."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Escribir por WhatsApp</a>
+  </div>
+  <img src="../img/mantel-simple.webp" width="1400" height="1100" alt="Bandeja en 3D con mini hamburguesas, canapés, tarteletas y una brocheta">
+</section>
+
+<section class="bloque menus onda" id="menus" aria-labelledby="t-men">
+  <h2 id="t-men">Cuatro menús</h2>
+  <ul>
+    <li><h3>Desayuno de trabajo</h3><p>Café, jugo, medialunas, fruta y sándwiches chicos.</p><b>$12.500</b></li>
+    <li><h3>Cumpleaños</h3><p>Empanadas, mini hamburguesas, brochetas, algo dulce y bebidas.</p><b>$21.000</b></li>
+    <li><h3>Cóctel</h3><p>Diez bocados por persona, fríos y calientes, servidos en bandeja.</p><b>$26.000</b></li>
+    <li><h3>Mesa dulce</h3><p>Tarteletas, macarons, cupcakes y fruta, con la mesa armada.</p><b>$11.500</b></li>
+  </ul>
+  <p>Precios por persona, desde 15 invitados. Incluyen el armado de la mesa. También preparamos opciones vegetarianas y sin lácteos.</p>
+</section>
+
+
+
+<section class="bloque nosotros" id="nosotros" aria-labelledby="t-nos">
+  <div>
+    <h2 id="t-nos">Quiénes somos</h2>
+    <p>Una cocina de Villa Urquiza que trabaja solo para eventos.</p>
+    <p>Hacemos la comida el mismo día, la llevamos, armamos la mesa y nos quedamos hasta que esté todo servido.</p>
+  </div>
+  <figure><div class="foto"><img src="../img/fotos/mantel-cocina.webp" width="1200" height="900" loading="lazy" alt="Manos terminando los platos en la cocina" onerror="falta(this)"><small>Foto de ejemplo</small></div><figcaption>En tu página, acá va la foto real de tu local, de tu equipo o tuya.</figcaption></figure>
+</section>
+
+</main>
+
+<section class="bloque lugar" id="donde" aria-labelledby="t-donde">
+  <div class="dos">
+    <div>
+      <h2 id="t-donde">Vení a probar</h2>
+      <p class="dir">Av. Las Magnolias 880,<br>Villa Urquiza, Buenos Aires</p>
+      <a class="boton" target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Estoy%20probando%20el%20ejemplo%20de%20Capas%20%28Mantel%2C%20Básica%29.%0A%0AHola%20Mantel%2C%20quiero%20un%20presupuesto%20para%20un%20evento."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Escribir por WhatsApp</a>
+    </div>
+    <dl aria-label="Horarios de la cocina">
+      <div><dt>Martes a viernes</dt><dd>10 a 19</dd></div>
+      <div><dt>Sábado</dt><dd>9 a 14</dd></div>
+      <div><dt>Domingo y lunes</dt><dd>Solo eventos</dd></div>
+    </dl>
+  </div>
+  <footer>Negocio de ejemplo. Los mensajes de WhatsApp le llegan a Capas. Los precios son de ejemplo.</footer>
+</section>
+<!-- pie de Capas: va en todas las paginas que hace el estudio -->
+<style>
+.firma-capas{--b:clamp(20px,5vw,72px);clear:both;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px clamp(24px,4vw,56px);align-items:center;padding:36px var(--b) 32px;background:#143a2e;color:#fff;font:400 16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;text-align:left}
+.firma-capas *{margin:0;max-width:none;letter-spacing:normal}
+.firma-capas .fc-marca{display:flex;align-items:center;gap:10px;font-size:24px;line-height:1;font-weight:800}
+.firma-capas .fc-marca svg{width:36px;height:36px;flex:none}
+.firma-capas .fc-lema{font-size:16px;color:#fff;text-wrap:pretty}
+.firma-capas a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;background:#ffcf33;color:#14231c;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.firma-capas a:hover{background:#ffdc66}
+.firma-capas a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.firma-capas .fc-legal{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.28);font-size:14px;color:#dfe9e3;text-wrap:pretty}
+@media(max-width:760px){.firma-capas{grid-template-columns:minmax(0,1fr);justify-items:start}.firma-capas .fc-legal{width:100%}}
+</style>
+<div class="firma-capas" role="contentinfo" aria-label="Página hecha por Capas">
+  <p class="fc-marca"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3l14 7-14 7-14-7z" fill="#ffcf33"/><path d="M3 17l14 7 14-7M3 24l14 7 14-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Capas</p>
+  <p class="fc-lema">Esta página la hizo Capas. Creamos páginas web para negocios y pymes, con escenas 3D propias y pedidos por WhatsApp.</p>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20de%20Mantel%20y%20quiero%20una%20para%20mi%20negocio."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quiero mi página</a>
+  <p class="fc-legal">© <span id="fc-anio">2026</span> Capas. Todos los derechos reservados. El diseño, las escenas 3D y el código de esta página son obra de Capas. No se pueden copiar, modificar ni usar en otro sitio sin su autorización por escrito.</p>
+</div>
+<script>document.getElementById('fc-anio').textContent=Math.max(2026,new Date().getFullYear())</script>
+
+</body>
+</html>

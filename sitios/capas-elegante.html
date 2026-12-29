@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capas, páginas web para empresas</title>
+<meta name="description" content="Páginas web para empresas y estudios profesionales de Argentina. Diseño sobrio, información clara y contacto directo por WhatsApp.">
+<meta name="claude:search" content="Página de Capas para empresas: el ejemplo del estilo elegante, sin 3D interactivo ni animaciones, que se ofrece desde el plan Premium.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&display=swap">
+<style>
+:root{color-scheme:light;--tinta:#17231f;--muro:#16241e;--niebla:#e9ecea;--laton:#dfb95c;--gris:#4d5a55;--linea:#c3cbc7;--borde:clamp(20px,5.5vw,96px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--tinta);font:400 17px/1.65 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+::selection{background:var(--laton);color:var(--tinta)}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(2.1rem,3.9vw,3.5rem)}
+h3{font-size:1.45rem}
+p{text-wrap:pretty}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 28px 10px 20px;border:1px solid var(--laton);background:var(--laton);color:var(--tinta);font:600 17px/1.25 'Hanken Grotesk',system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.boton:hover{background:#fff;border-color:var(--tinta)}
+.bloque{padding:clamp(72px,9vw,144px) var(--borde)}
+
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linea);display:flex;flex-wrap:wrap;align-items:center;gap:0 clamp(18px,2.6vw,40px);padding:10px var(--borde)}
+header a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:500}
+header a:hover{text-decoration:underline}
+.marca{gap:12px;margin-right:auto;font:600 1.6rem/1 'Hanken Grotesk',system-ui,sans-serif;letter-spacing:-.01em}
+.marca:hover{text-decoration:none!important}
+header nav{display:flex;gap:clamp(18px,2.6vw,40px)}
+@media (max-width:900px){header nav{order:3;width:100%;justify-content:space-between;gap:12px}header nav a{min-height:44px}html{scroll-padding-top:122px}}
+
+.portada{position:relative;background:var(--muro);color:#fff}
+.portada img{aspect-ratio:2308/941;object-fit:cover}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(14 28 22/.88) 0%,rgb(14 28 22/.85) 28%,rgb(14 28 22/.55) 34%,rgb(14 28 22/.14) 43%,rgb(14 28 22/0) 52%)}
+.portada div{position:absolute;z-index:1;inset:0 auto 0 0;width:35.5%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-left:var(--borde)}
+h1{font-size:clamp(2.3rem,3.7vw,4.6rem);line-height:1.08}
+.portada p{font-size:1.125rem;line-height:1.5;max-width:32ch}
+.portada .rubro{font-weight:500;margin-bottom:12px}
+.portada h1+p{margin:20px 0 30px}
+@media (max-width:1000px){.portada img{aspect-ratio:16/9}.portada::after{display:none}.portada div{position:static;width:auto;padding:36px var(--borde) 52px}h1{font-size:clamp(2.3rem,8.4vw,3.6rem)}}
+
+.flota{position:fixed;z-index:6;right:clamp(14px,2vw,32px);bottom:clamp(14px,2vw,32px);display:block;width:60px;height:60px;border-radius:50%;box-shadow:0 6px 20px rgb(14 28 22/.35)}
+.flota svg{width:60px!important;height:60px!important;margin:0!important;display:block}
+.flota:focus-visible{outline-color:var(--tinta)}
+
+.idea{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px clamp(40px,8vw,140px);align-items:end}
+.idea p{max-width:44ch}
+
+.servicio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--niebla)}
+.servicio>img{height:100%;object-fit:cover;object-position:50% 20%}
+.servicio>div{padding:clamp(64px,8vw,128px) var(--borde) clamp(64px,8vw,128px) clamp(32px,6vw,104px)}
+.servicio dl{margin-top:36px}
+.servicio dl div{padding:18px 0;border-top:1px solid #aeb9b4}
+dt{font:400 1.35rem/1.25 Marcellus,Georgia,serif}
+.servicio dd{margin-top:4px;color:var(--gris);max-width:52ch}
+@media (max-width:900px){.idea,.servicio{grid-template-columns:minmax(0,1fr)}.servicio>img{height:auto;aspect-ratio:1;object-position:50% 0}.servicio>div{padding-inline:var(--borde)}}
+
+.metodo ol{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(24px,3vw,56px);margin-top:clamp(36px,4vw,64px)}
+.metodo li{counter-increment:p;border-top:1px solid var(--tinta);padding-top:18px}
+.metodo li::before{content:counter(p);font:400 1.45rem/1 Marcellus,Georgia,serif;display:block;margin-bottom:28px}
+.metodo li p{margin-top:10px;color:var(--gris)}
+@media (max-width:1000px){.metodo ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.metodo ol{grid-template-columns:minmax(0,1fr)}.metodo li::before{margin-bottom:12px}}
+
+.garantia{background:var(--muro);color:#fff;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px clamp(40px,7vw,120px);align-items:start}
+.garantia .valor{margin-top:28px;max-width:34ch}
+.garantia .valor b{display:block;font:400 clamp(2rem,3.200vw,3rem)/1.15 Marcellus,Georgia,serif;color:var(--laton);font-variant-numeric:lining-nums}
+.garantia dl div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 32px;padding:24px 0;border-top:1px solid rgb(255 255 255/.32)}
+.garantia dl div:last-child{border-bottom:1px solid rgb(255 255 255/.32)}
+.garantia dd{color:#dbe2de}
+@media (max-width:900px){.garantia,.garantia dl div{grid-template-columns:minmax(0,1fr)}}
+
+.contacto{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:36px clamp(40px,7vw,120px);align-items:start;background:var(--niebla)}
+.contacto h2+p{margin-top:16px;max-width:40ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+form>div{display:grid;gap:7px;align-content:start}
+.ancho{grid-column:1/-1}
+label{font-weight:600}
+.campo{width:100%;min-height:54px;padding:12px 14px;border:1px solid #67756f;border-radius:0;background:#fff;color:var(--tinta);font:400 17px/1.4 'Hanken Grotesk',system-ui,sans-serif;caret-color:var(--muro)}
+textarea.campo{min-height:120px;resize:vertical}
+.campo[aria-invalid=true]{border:2px solid #97281f}
+.error{color:#8a2119;font-weight:600;font-size:16px}
+form .boton{justify-self:start;background:var(--muro);border-color:var(--muro);color:#fff}
+form .boton:hover{background:#fff;color:var(--tinta)}
+@media (max-width:900px){.contacto{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){form{grid-template-columns:minmax(0,1fr)}form .boton{width:100%}}
+
+footer{padding:40px var(--borde) 96px;display:flex;flex-wrap:wrap;gap:16px 48px;align-items:center;justify-content:space-between}
+footer .legal{width:100%;max-width:none;padding-top:20px;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}
+footer p{font-size:15px;color:var(--gris);max-width:62ch}
+</style>
+<script>/* avisa a la galería que la página cargó */if(parent!==self)parent.postMessage('capas-lista','*');</script>
+</head>
+<body>
+<header>
+  <a class="marca" href="#inicio"><svg viewBox="0 0 34 32" width="36" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter"><path d="M17 2l14 7-14 7L3 9z" fill="currentColor"/><path d="M3 15.500l14 7 14-7M3 22l14 7 14-7"/></g></svg>Capas</a>
+  <nav aria-label="Partes de la página"><a href="#servicio">Servicio</a><a href="#metodo">Método</a><a href="#condiciones">Condiciones</a><a href="#contacto">Contacto</a></nav>
+  <a target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20para%20empresas%20y%20quiero%20hacer%20una%20consulta."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Escribirnos</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <picture><source media="(max-width:1000px)" srcset="../img/empresa-logo.webp" width="1672" height="941"><img src="../img/empresa-cabecera.webp" width="2308" height="941" alt="El logo de Capas en relieve dorado sobre un gran vidrio. Detrás, desenfocada, una oficina luminosa con dos personas trabajando en sus computadoras"></picture>
+  <div>
+    <p class="rubro">Páginas web para empresas</p>
+    <h1>Una página a la altura de su empresa</h1>
+    <p>Diseño sobrio, información clara y contacto directo por WhatsApp.</p>
+    <a class="boton" target="_blank" rel="noopener" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20para%20empresas%20y%20quiero%20hacer%20una%20consulta."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Hacer una consulta</a>
+  </div>
+</section>
+
+<section class="bloque idea">
+  <h2>Antes de reunirse con usted, sus clientes lo buscan en internet</h2>
+  <p>Lo que encuentran también habla de su empresa. En Capas diseñamos páginas serenas y ordenadas, donde cada dato está en su lugar y nada distrae de lo importante.</p>
+</section>
+
+<section class="servicio" id="servicio">
+  <img src="../img/empresa-logo-detalle.webp" width="1096" height="1690" loading="lazy" alt="Detalle del símbolo de Capas en relieve dorado, con la oficina desenfocada detrás">
+  <div>
+    <h2>Lo que incluye su página</h2>
+    <dl>
+      <div><dt>Presentación de la empresa</dt><dd>Quiénes son, qué hacen y cómo trabajan, en un lenguaje claro.</dd></div>
+      <div><dt>Servicios explicados</dt><dd>Un espacio para cada área, con lo que el cliente necesita saber antes de consultar.</dd></div>
+      <div><dt>Fotografías reales</dt><dd>Hasta veinte fotos de sus oficinas, su equipo y sus trabajos, tratadas con un mismo criterio.</dd></div>
+      <div><dt>Consultas ordenadas</dt><dd>Un formulario breve para que sus clientes le escriban al WhatsApp de su empresa, con el mensaje ya armado.</dd></div>
+      <div><dt>Textos preparados para Google</dt><dd>Títulos y descripciones pensados para que lo encuentren por su nombre y por su actividad.</dd></div>
+      <div><dt>Lectura cómoda en el celular</dt><dd>La misma calidad en una pantalla grande y en la mano.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="bloque metodo" id="metodo">
+  <h2>Cómo trabajamos</h2>
+  <ol>
+    <li><h3>Conversamos</h3><p>Nos cuenta qué hace su empresa, a quién se dirige y qué le consultan siempre.</p></li>
+    <li><h3>Diseñamos</h3><p>Definimos con usted la letra, los colores y las imágenes que mejor la representan.</p></li>
+    <li><h3>Revisamos</h3><p>Usted ve la página en su celular y en su computadora, y nos indica qué ajustar.</p></li>
+    <li><h3>La ponemos en línea</h3><p>Queda en su dominio, lista para sus tarjetas, sus correos y sus redes.</p></li>
+  </ol>
+</section>
+
+<section class="bloque garantia" id="condiciones">
+  <div>
+    <h2>Condiciones claras desde el principio</h2>
+    <p class="valor"><b>Desde $500.000</b> En pesos argentinos, por única vez.</p>
+  </div>
+  <dl>
+    <div><dt>El dominio es suyo</dt><dd>Su dirección en internet queda siempre a nombre de su empresa.</dd></div>
+    <div><dt>Los archivos también</dt><dd>Si más adelante prefiere ocuparse por su cuenta, le entregamos la página completa y le transferimos el dominio.</dd></div>
+    <div><dt>Dominio y alojamiento, aparte</dt><dd>Se renuevan una vez por año. Puede contratarlos usted o encargarnos la gestión, al valor de ese momento más un 10&nbsp;% de comisión.</dd></div>
+    <div><dt>Sus clientes le escriben a usted</dt><dd>Cuando alguien consulta desde su página, el mensaje llega directo al WhatsApp de su empresa. Capas no lo recibe ni lo ve.</dd></div>
+    <div><dt>Trato directo con Capas</dt><dd>Mientras hacemos su página, usted habla con nosotros por WhatsApp, sin intermediarios.</dd></div>
+  </dl>
+</section>
+
+<section class="bloque contacto" id="contacto">
+  <div>
+    <h2>Conversemos</h2>
+    <p>Complete estos datos y se abrirá WhatsApp con su consulta escrita. Solo queda enviarla.</p>
+  </div>
+  <div>
+    <form id="consulta" novalidate>
+      <div><label for="empresa">Empresa</label><input class="campo" id="empresa" maxlength="80" autocomplete="organization" aria-describedby="e-empresa"><p class="error" id="e-empresa" hidden>Escriba el nombre de su empresa.</p></div>
+      <div><label for="nombre">Su nombre</label><input class="campo" id="nombre" maxlength="80" autocomplete="name" aria-describedby="e-nombre"><p class="error" id="e-nombre" hidden>Escriba su nombre.</p></div>
+      <div class="ancho"><label for="tema">Qué necesita</label><select class="campo" id="tema"><option>Una página nueva para la empresa</option><option>Renovar la página que ya tenemos</option><option>Una página para un proyecto o una marca</option><option>Otra consulta</option></select></div>
+      <div class="ancho"><label for="detalle">Detalle (opcional)</label><textarea class="campo" id="detalle" maxlength="600" rows="4"></textarea></div>
+      <button class="boton ancho"><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Enviar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+<a class="flota" target="_blank" rel="noopener" aria-label="Escribirnos por WhatsApp" href="https://wa.me/5493517898772?text=Hola%20Capas%2C%20vi%20la%20p%C3%A1gina%20para%20empresas%20y%20quiero%20hacer%20una%20consulta."><svg class="wa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="width:26px;height:26px;flex:none;margin:0 9px 0 0"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="20" cy="20" r="18.4" fill="#25d366"/><path fill="#fff" transform="translate(8.6 8.2) scale(.96)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<footer>
+  <a class="marca" href="#inicio" style="display:inline-flex;align-items:center;text-decoration:none"><svg viewBox="0 0 34 32" width="36" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter"><path d="M17 2l14 7-14 7L3 9z" fill="currentColor"/><path d="M3 15.500l14 7 14-7M3 22l14 7 14-7"/></g></svg>Capas</a>
+  <p>Capas, estudio de páginas web para negocios y empresas. La imagen de la oficina es ilustrativa. En su página van las fotos de su empresa.</p>
+  <p class="legal">© <span class="anio">2026</span> Capas. Todos los derechos reservados. El diseño, las imágenes y el código de esta página son obra de Capas. No se pueden copiar, modificar ni usar en otro sitio sin su autorización por escrito.</p>
+</footer>
+<script>document.querySelector('.anio').textContent=Math.max(2026,new Date().getFullYear())</script>
+<script>
+document.getElementById('consulta').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=function(i){return document.getElementById(i).value.trim()}, mal=null;
+  ['empresa','nombre'].forEach(function(i){var c=document.getElementById(i),f=!v(i);c.setAttribute('aria-invalid',f);document.getElementById('e-'+i).hidden=!f;if(f&&!mal)mal=c});
+  if(mal){mal.focus();return}
+  var a=document.createElement('a');a.target='_blank';a.rel='noopener';
+  a.href='https://wa.me/5493517898772?text='+encodeURIComponent('Hola Capas, soy '+v('nombre')+', de '+v('empresa')+'.\nNecesito: '+v('tema').toLowerCase()+'.'+(v('detalle')?'\n'+v('detalle'):'')+'\nVi la página para empresas.');
+  document.body.appendChild(a);a.click();a.remove();
+});
+document.getElementById('consulta').addEventListener('input',function(e){if(e.target.getAttribute('aria-invalid')==='true'&&e.target.value.trim()){e.target.setAttribute('aria-invalid','false');document.getElementById('e-'+e.target.id).hidden=true}});
+</script>
+</body>
+</html>
